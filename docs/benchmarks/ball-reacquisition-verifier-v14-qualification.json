@@ -1,0 +1,265 @@
+{
+  "calibration_projection_count": 147,
+  "calibration_sample_coverage": 0.98,
+  "candidate_cache_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/qualification/SNGS-081-candidates.json.gz",
+  "candidate_cache_sha256": "6d5d4347d813a275fe4624f825497425912ec6fbff2b1a03afc6a31f4ac282e4",
+  "candidate_frame_count": 731,
+  "contract_path": "docs/benchmarks/ball-reacquisition-verifier-v14-qualification-contract.json",
+  "contract_sha256": "0c77f13f73aa7e8c277a0b84227dd69911660df6dfe7703a67c05980f25d1e52",
+  "dependency_versions": {
+    "opencv-python-headless": "4.13.0.92",
+    "supervision": "0.27.0.post2",
+    "torch": "2.13.0",
+    "ultralytics": "8.4.104"
+  },
+  "event_count": 26,
+  "event_predictions": [
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 5.637533833915195e-05,
+      "pretrained_probability": 0.7875900864601135,
+      "scratch_probability": 0.029293255880475044,
+      "source_frame_index": 23
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.00012134657309464577,
+      "pretrained_probability": 0.8878609538078308,
+      "scratch_probability": 0.6909402012825012,
+      "source_frame_index": 24
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.000124068748031906,
+      "pretrained_probability": 0.9876420497894287,
+      "scratch_probability": 0.68873131275177,
+      "source_frame_index": 25
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.00021479610859611887,
+      "pretrained_probability": 0.2299402952194214,
+      "scratch_probability": 0.12839341163635254,
+      "source_frame_index": 55
+    },
+    {
+      "accepted": true,
+      "label": 0,
+      "normalized_candidate_area": 0.00024326879434132328,
+      "pretrained_probability": 0.6948093771934509,
+      "scratch_probability": 0.2403459995985031,
+      "source_frame_index": 56
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 0.000163739781773647,
+      "pretrained_probability": 0.9048733711242676,
+      "scratch_probability": 0.0355810783803463,
+      "source_frame_index": 57
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 0.00021352155718314288,
+      "pretrained_probability": 0.00924329087138176,
+      "scratch_probability": 1.1286785593256354e-05,
+      "source_frame_index": 100
+    },
+    {
+      "accepted": false,
+      "label": 1,
+      "normalized_candidate_area": 0.0002908312269254914,
+      "pretrained_probability": 0.001744197099469602,
+      "scratch_probability": 0.5821382999420166,
+      "source_frame_index": 102
+    },
+    {
+      "accepted": false,
+      "label": 1,
+      "normalized_candidate_area": 6.752137495273075e-05,
+      "pretrained_probability": 0.39798301458358765,
+      "scratch_probability": 0.8768391609191895,
+      "source_frame_index": 211
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 7.815530781819555e-05,
+      "pretrained_probability": 0.9798062443733215,
+      "scratch_probability": 0.12664934992790222,
+      "source_frame_index": 323
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 8.191010854918407e-05,
+      "pretrained_probability": 0.9952147006988525,
+      "scratch_probability": 0.37764230370521545,
+      "source_frame_index": 324
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 8.268273855921709e-05,
+      "pretrained_probability": 0.9237456321716309,
+      "scratch_probability": 0.8569382429122925,
+      "source_frame_index": 325
+    },
+    {
+      "accepted": false,
+      "label": 1,
+      "normalized_candidate_area": 6.933220964892377e-05,
+      "pretrained_probability": 0.9979071617126465,
+      "scratch_probability": 0.7855474948883057,
+      "source_frame_index": 327
+    },
+    {
+      "accepted": false,
+      "label": 1,
+      "normalized_candidate_area": 6.175651827275201e-05,
+      "pretrained_probability": 0.9955658316612244,
+      "scratch_probability": 0.2191036194562912,
+      "source_frame_index": 328
+    },
+    {
+      "accepted": false,
+      "label": 1,
+      "normalized_candidate_area": 6.0969915474192986e-05,
+      "pretrained_probability": 0.9339911341667175,
+      "scratch_probability": 0.43140801787376404,
+      "source_frame_index": 329
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.00017360689667884237,
+      "pretrained_probability": 0.3324189782142639,
+      "scratch_probability": 0.3369537889957428,
+      "source_frame_index": 600
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.00018073608893987342,
+      "pretrained_probability": 0.8658097982406616,
+      "scratch_probability": 0.40332549810409546,
+      "source_frame_index": 601
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 2.786816022880548e-05,
+      "pretrained_probability": 0.0030165910720825195,
+      "scratch_probability": 0.00012393263750709593,
+      "source_frame_index": 614
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 3.0799331266560916e-05,
+      "pretrained_probability": 0.011204165406525135,
+      "scratch_probability": 0.0027781890239566565,
+      "source_frame_index": 615
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.0001335379504922053,
+      "pretrained_probability": 0.7690587639808655,
+      "scratch_probability": 0.4016629457473755,
+      "source_frame_index": 619
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.00011808051913428727,
+      "pretrained_probability": 0.9487255811691284,
+      "scratch_probability": 0.6501435041427612,
+      "source_frame_index": 620
+    },
+    {
+      "accepted": true,
+      "label": 1,
+      "normalized_candidate_area": 0.00011601969980027341,
+      "pretrained_probability": 0.9942873120307922,
+      "scratch_probability": 0.6476582884788513,
+      "source_frame_index": 621
+    },
+    {
+      "accepted": false,
+      "label": 1,
+      "normalized_candidate_area": 7.207002305895677e-05,
+      "pretrained_probability": 0.9191563725471497,
+      "scratch_probability": 0.39956581592559814,
+      "source_frame_index": 636
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 0.00014792023697860534,
+      "pretrained_probability": 0.05314512550830841,
+      "scratch_probability": 0.0007095892797224224,
+      "source_frame_index": 669
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 7.002722180105694e-05,
+      "pretrained_probability": 0.1357293277978897,
+      "scratch_probability": 0.043549150228500366,
+      "source_frame_index": 670
+    },
+    {
+      "accepted": false,
+      "label": 0,
+      "normalized_candidate_area": 0.0001337730215109444,
+      "pretrained_probability": 0.040593575686216354,
+      "scratch_probability": 0.00943375751376152,
+      "source_frame_index": 702
+    }
+  ],
+  "experiment_id": "ball-reacquisition-verifier-v14",
+  "hardware": "Darwin 27.0.0, arm64",
+  "homographies_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/qualification/SNGS-081-homographies.json",
+  "homographies_sha256": "64982d9ebf82ba99d926ad0f04cb97aa6b07ff0e2cdbf7f6f2b28b1543f6c093",
+  "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-081/Labels-GameState.json",
+  "labels_sha256": "fa79b93c8812e5b44796dd848ca35c77cb6028cae84286fa0d02e35a65b9b1e3",
+  "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/qualification/SNGS-081-manifest.json.gz",
+  "manifest_sha256": "43d4ae36066baf4b63936fa272f50f5a5c6bdc41eddf9f8bfe15a52fb0f5216a",
+  "metrics": {
+    "f1": 0.7586206896551724,
+    "false_negatives": 6,
+    "false_positives": 1,
+    "precision": 0.9166666666666666,
+    "recall": 0.6470588235294118,
+    "threshold": 0.5,
+    "true_negatives": 8,
+    "true_positives": 11
+  },
+  "minimum_calibration_sample_coverage": 0.9,
+  "minimum_event_count": 5,
+  "minimum_negative_event_count": 1,
+  "minimum_normalized_candidate_area": 7.233796296296296e-05,
+  "minimum_positive_event_count": 3,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "negative_event_count": 9,
+  "phase": "qualification",
+  "positive_event_count": 17,
+  "pretrained_probability_threshold": 0.05,
+  "reasons": [
+    "recall_below_gate"
+  ],
+  "schema_version": "1.0",
+  "scratch_probability_threshold": 0.07,
+  "sequence": "SNGS-081",
+  "source_video_path": "data/raw/video/soccernet/SNGS-081.mp4",
+  "source_video_sha256": "45d57bcd185ad7c0c2b63b7b168c96b9589def6f3b7f8bca90f12c38e57c8cf9",
+  "status": "failed",
+  "test_access_status": "not_downloaded_not_inspected"
+}

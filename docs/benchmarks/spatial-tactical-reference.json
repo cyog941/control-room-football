@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "evaluation": "spatial_tactical_reference",
+  "source": "professional_annotation_ground_truth",
+  "dataset": "SoccerNet Game State",
+  "sequence": "SNGS-033",
+  "dataset_version": "1.3",
+  "fps": 25.0,
+  "team_zero_label": "right",
+  "team_zero_attacking_direction": -1,
+  "reference_frame_count": 750,
+  "ball_frame_count": 417,
+  "tactical_state_count": 111,
+  "possession_state_counts": {
+    "0": 15,
+    "1": 96
+  },
+  "trends": {
+    "1": {
+      "schema_version": "1.0",
+      "team_id": 1,
+      "state": "stable",
+      "sample_size": 96,
+      "start_timestamp_s": 24.32,
+      "end_timestamp_s": 29.4,
+      "earlier_attack_potential": 0.37595518984617954,
+      "recent_attack_potential": 0.3636624945022856,
+      "attack_change": -0.012292695343893933,
+      "earlier_defensive_stability": 0.8861910034788987,
+      "recent_defensive_stability": 0.8835982126343886,
+      "stability_change": -0.002592790844510029,
+      "recent_sustainable_threat": 0.32132481292271575,
+      "limitations": "Trend uses visible possession frames only; thresholds are transparent research defaults awaiting analyst calibration."
+    }
+  },
+  "teams_without_trend": [
+    0
+  ],
+  "limitations": [
+    "This validates tactical-rule behavior on professional ground-truth annotations; it is not model accuracy.",
+    "Possession is a nearest-visible-player proxy within four metres.",
+    "Attack potential is a transparent spatial index, not xG.",
+    "Rest-defence stability uses visible players only and cannot recover off-camera structure."
+  ]
+}

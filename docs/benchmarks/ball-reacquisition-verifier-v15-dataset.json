@@ -1,0 +1,86 @@
+{
+  "contract_path": "docs/benchmarks/ball-reacquisition-verifier-v15-development-contract.json",
+  "contract_sha256": "b727374cf9dbd75bd873d395d5d4193323d80cba7d815378838ade3f97cd5384",
+  "data_policy": "Fusion rows remain local because they are derived from licensed match annotations and frames. Committed evidence contains hashes and aggregate counts only.",
+  "event_count": 283,
+  "experiment_id": "ball-reacquisition-verifier-v15",
+  "group_count": 6,
+  "groups": [
+    {
+      "event_count": 48,
+      "fold_index": 0,
+      "negative_event_count": 16,
+      "positive_event_count": 32,
+      "sequences": [
+        "SNGS-033",
+        "SNGS-085",
+        "SNGS-079",
+        "SNGS-080"
+      ]
+    },
+    {
+      "event_count": 70,
+      "fold_index": 1,
+      "negative_event_count": 17,
+      "positive_event_count": 53,
+      "sequences": [
+        "SNGS-086",
+        "SNGS-087",
+        "SNGS-084"
+      ]
+    },
+    {
+      "event_count": 37,
+      "fold_index": 2,
+      "negative_event_count": 5,
+      "positive_event_count": 32,
+      "sequences": [
+        "SNGS-088",
+        "SNGS-089",
+        "SNGS-090"
+      ]
+    },
+    {
+      "event_count": 54,
+      "fold_index": 3,
+      "negative_event_count": 8,
+      "positive_event_count": 46,
+      "sequences": [
+        "SNGS-091",
+        "SNGS-092",
+        "SNGS-093"
+      ]
+    },
+    {
+      "event_count": 48,
+      "fold_index": 4,
+      "negative_event_count": 11,
+      "positive_event_count": 37,
+      "sequences": [
+        "SNGS-094",
+        "SNGS-095",
+        "SNGS-096"
+      ]
+    },
+    {
+      "event_count": 26,
+      "fold_index": 5,
+      "negative_event_count": 9,
+      "positive_event_count": 17,
+      "sequences": [
+        "SNGS-081"
+      ]
+    }
+  ],
+  "negative_event_count": 66,
+  "positive_event_count": 217,
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "qualification_sequence": "SNGS-082",
+  "rows_path": "artifacts/ball-training/ball-reacquisition-verifier-v15/development/rows.json.gz",
+  "rows_sha256": "42b0c16be1cad3dfd2c30b41ff6248f94506d517c89a1c6d05eedad6e9d8d73f",
+  "schema_version": "1.0",
+  "sequence_count": 17,
+  "status": "development_dataset_built",
+  "test_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083"
+}

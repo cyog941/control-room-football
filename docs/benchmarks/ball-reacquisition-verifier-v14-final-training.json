@@ -1,0 +1,105 @@
+{
+  "component_combination": "logical_and",
+  "contract_path": "docs/benchmarks/ball-reacquisition-verifier-v14-consensus-contract.json",
+  "contract_sha256": "5557e665ca435b42ccda85360605754fad5c074a9b8697b02753c2845c3bae5e",
+  "dependency_versions": {
+    "opencv-python-headless": "4.13.0.92",
+    "supervision": "0.27.0.post2",
+    "torch": "2.13.0",
+    "ultralytics": "8.4.104"
+  },
+  "device": "mps",
+  "experiment_id": "ball-reacquisition-verifier-v14",
+  "hardware": "Darwin 27.0.0, arm64",
+  "limitations": [
+    "Neither checkpoint has seen qualification or test data.",
+    "Qualification is required before any test access.",
+    "Product non-regression remains required before promotion."
+  ],
+  "minimum_normalized_candidate_area": 7.233796296296296e-05,
+  "pretrained": {
+    "checkpoint_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/final/pretrained.pt",
+    "checkpoint_sha256": "e48381373cdab2ed908cb5b91c644672cd92d03fe6d1e7e03e427af3d4e5dc05",
+    "epochs_completed": 2,
+    "negative_example_count": 500,
+    "normalization": {
+      "mean": [
+        -1.2203143218273642,
+        0.8082804844310381,
+        0.9164288796603451,
+        0.41873128927328607,
+        0.10930867498578474,
+        0.5288876624614856
+      ],
+      "standard_deviation": [
+        0.6007235570790113,
+        3.774069764739149,
+        3.6080802071642646,
+        0.799257125624959,
+        0.15465912184996813,
+        0.13249791761976384
+      ]
+    },
+    "positive_example_count": 7533,
+    "pretrained_visual_weights_loaded": true,
+    "pretrained_visual_weights_sha256": "047dcff4addef86ea5bc2eff13c9614dc11f47ab1160d0a71a25e7db994f4e1f",
+    "probability_threshold": 0.05,
+    "source_experiment_id": "ball-reacquisition-verifier-v13",
+    "training_example_count": 8033,
+    "training_losses": [
+      0.042773793179383686,
+      0.01700267303801334
+    ]
+  },
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "qualification_sequence": "SNGS-081",
+  "schema_version": "1.0",
+  "scratch": {
+    "checkpoint_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/final/scratch.pt",
+    "checkpoint_sha256": "5c558823eb1b939da8ef200ea732c5c425ffda68ba93356662cdf52cfb564d0f",
+    "epochs_completed": 12,
+    "negative_example_count": 500,
+    "normalization": {
+      "mean": [
+        -1.2203143218273642,
+        0.8082804844310381,
+        0.9164288796603451,
+        0.41873128927328607,
+        0.10930867498578474,
+        0.5288876624614856
+      ],
+      "standard_deviation": [
+        0.6007235570790113,
+        3.774069764739149,
+        3.6080802071642646,
+        0.799257125624959,
+        0.15465912184996813,
+        0.13249791761976384
+      ]
+    },
+    "positive_example_count": 7533,
+    "probability_threshold": 0.07,
+    "source_experiment_id": "ball-reacquisition-verifier-v12",
+    "training_example_count": 8033,
+    "training_losses": [
+      0.0700398597991045,
+      0.045184620482979033,
+      0.03823783224919034,
+      0.0349537752922098,
+      0.033272546086611995,
+      0.03231510369819676,
+      0.03218151826620636,
+      0.03193053298536027,
+      0.03136857319971043,
+      0.03103748097279353,
+      0.030159788739298372,
+      0.03035780150138633
+    ]
+  },
+  "selection_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v14-consensus-development.json",
+  "selection_evidence_sha256": "384cedb7ea2ae88309ea9fd6c715689f95fdc35f3007df36c2436ee642328b77",
+  "status": "trained_development_only",
+  "test_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083",
+  "training_sequence_count": 16
+}

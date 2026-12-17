@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v5-spatial-full-rate-policy",
+  "registered_at": "2026-07-27T00:40:00Z",
+  "registration_policy": "detector_tracker_calibration_and_splits_frozen_before_qualification_or_test_download",
+  "purpose": "Use verified pitch context to reject off-field false proposals while recovering lower-confidence on-field balls at the full 25-fps deployment rate.",
+  "model_lineage": {
+    "training_run_id": "yolo26n-p2-match-separated-v3",
+    "training_evidence_sha256": "f2bb55b7d7580c7e5aa7e5c7b069cc54561f98c0042c22814c8294145ea6f744",
+    "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18"
+  },
+  "frozen_temporal_policy": {
+    "selection_mode": "causal_constant_velocity",
+    "activation_threshold": 0.2,
+    "candidate_floor": 0.001,
+    "continuation_threshold": 0.001,
+    "maximum_displacement_px_per_sample": 160.0,
+    "nominal_frame_step": 5,
+    "maximum_gap_samples": 5,
+    "continuity_weight": 1.0,
+    "use_velocity": true
+  },
+  "calibration_lineage": {
+    "provider": "PnLCalib external research comparator",
+    "checkout_commit": "8c87391d6f4ea40c5e4d65e61529916c7a49ce62",
+    "keypoint_weights_sha256": "7ea78fa76aaf94976a8eca428d6e3c59697a93430cba1a4603e20284b61f5113",
+    "line_weights_sha256": "d72f4ed71734a2e3df9fa084f666e9b8adaef21bf69bac8952d6d3f970ff7455",
+    "calibration_frame_stride": 5
+  },
+  "spatial_filter_policy": {
+    "pitch_margin_m": 0.0,
+    "maximum_homography_age_frames": 4,
+    "missing_calibration_policy": "preserve_candidates",
+    "minimum_calibration_sample_coverage": 0.9
+  },
+  "development_selection_evidence": {
+    "path": "docs/benchmarks/ball-detector-v5-spatial-development.json",
+    "sequences": [
+      "SNGS-033-professional-replay",
+      "SNGS-085",
+      "SNGS-086",
+      "SNGS-087",
+      "SNGS-094",
+      "SNGS-095",
+      "SNGS-096"
+    ],
+    "passing_policy_count": 6,
+    "minimum_observed_precision": 0.8460111317254174,
+    "minimum_observed_recall": 0.7266666666666667
+  },
+  "validation_gate": {
+    "sequence": "SNGS-088",
+    "frame_stride": 1,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "qualification_only_no_parameter_selection",
+    "required_before_test_access": "passed"
+  },
+  "release_gate": {
+    "sequence": "SNGS-089",
+    "frame_stride": 1,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "one_shot_held_out_sequence",
+    "integration_requires_status": "passed"
+  },
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "test_access_status": "not_downloaded_not_inspected",
+  "data_policy": "SoccerNet assets and derived artifacts remain local under the dataset terms."
+}

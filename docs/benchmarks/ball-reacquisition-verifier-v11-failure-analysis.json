@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "ball-reacquisition-verifier-v11",
+  "status": "failed_not_promoted",
+  "qualification_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v11-qualification.json",
+  "qualification_evidence_sha256": "f067ecef8f09b18a7b72be415ac1d12fd0fe9ef45f56a78fcfa30b6d8d001e80",
+  "qualification_sequence": "SNGS-080",
+  "test_sequence": "SNGS-083",
+  "test_access_status": "not_downloaded_not_inspected",
+  "observed_gates": {
+    "precision": 0.7777777777777778,
+    "minimum_precision": 0.8,
+    "recall": 1.0,
+    "minimum_recall": 0.7,
+    "calibration_sample_coverage": 0.6866666666666666,
+    "minimum_calibration_sample_coverage": 0.9
+  },
+  "false_accept_audit": [
+    {
+      "source_frame_index": 206,
+      "verifier_probability": 0.1881653219461441,
+      "candidate_center_error_current_frame_px": 40.42013220816873,
+      "minimum_center_error_plus_or_minus_one_frame_px": 35.88249486195629,
+      "nearest_truth_source_frame_index": 205,
+      "visual_diagnosis": "head-like player distractor near an occluded ball trajectory",
+      "interpretation": "genuine hard negative"
+    },
+    {
+      "source_frame_index": 311,
+      "verifier_probability": 0.1518135815858841,
+      "candidate_center_error_current_frame_px": 50.72680111391607,
+      "minimum_center_error_plus_or_minus_one_frame_px": 9.384508530534928,
+      "nearest_truth_source_frame_index": 312,
+      "visual_diagnosis": "fast motion-blurred ball aligned to the following annotation",
+      "interpretation": "current-frame-only truth mismatch"
+    }
+  ],
+  "causal_evaluation_diagnosis": {
+    "source_frame_index": 311,
+    "preceding_true_accept_source_frame_index": 310,
+    "issue": "Independent event scoring does not update tracker history after a verifier acceptance, so later candidate states can differ from the live integrated path.",
+    "required_change": "Evaluate the verifier inside the causal tracker and score the resulting full sequence."
+  },
+  "calibration_diagnosis": {
+    "homographies_sha256": "626db94ccc258bc9d485443745c9eb8e0e0f7c59b931845c6a5836ac818c8f50",
+    "requested_samples": 150,
+    "published_projections": 103,
+    "failed_samples": 47,
+    "persistent_failure_range": {
+      "first_frame_index": 520,
+      "last_frame_index": 745,
+      "frame_stride": 5
+    },
+    "interpretation": "The fixed external calibration comparator did not maintain the frozen coverage gate on this camera view."
+  },
+  "next_experiment_requirements": [
+    "Treat SNGS-080 only as development-visible evidence after this frozen failure.",
+    "Add adjacent-frame ball-truth tolerance for fast motion while retaining frame 206 as a hard negative.",
+    "Train and evaluate the verifier inside the causal tracker rather than as independent events.",
+    "Develop calibration recovery separately and qualify it on a fresh untouched match.",
+    "Use a new untouched qualification sequence while keeping SNGS-083 sealed as the one-shot test."
+  ],
+  "prohibited_actions": [
+    "Do not change or rerun the v11 qualification gate.",
+    "Do not reinterpret v11 as passed.",
+    "Do not access SNGS-083 before a new experiment passes a fresh qualification."
+  ]
+}

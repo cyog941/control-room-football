@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v4-temporal-policy",
+  "registered_at": "2026-07-26T23:04:00Z",
+  "amended_at": "2026-07-26T23:10:00Z",
+  "amendment_reason": "The preregistered SNGS-097 and SNGS-098 identifiers are absent from the official 58-sequence validation archive. They were replaced before any new sequence footage or labels were downloaded or inspected.",
+  "registration_policy": "policy_and_splits_frozen_before_validation_or_test_download",
+  "purpose": "Reduce temporal false positives while preserving the v3 detector's cross-match recall without retraining or weakening the release gate.",
+  "model_lineage": {
+    "training_run_id": "yolo26n-p2-match-separated-v3",
+    "selected_training_epoch": 9,
+    "training_evidence_sha256": "f2bb55b7d7580c7e5aa7e5c7b069cc54561f98c0042c22814c8294145ea6f744",
+    "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+    "v3_test_evidence_sha256": "e3dbab1bc1f5d86c22388313e7a8237fa1675efb3e7a94dc15476abdcc220e8a",
+    "decision": "reuse_detector_checkpoint_without_retraining"
+  },
+  "development_policy_selection": {
+    "sequences": [
+      "SNGS-085",
+      "SNGS-094",
+      "SNGS-095",
+      "SNGS-096"
+    ],
+    "objective": "maximize_minimum_f1_subject_to_precision_at_least_0.8_and_recall_at_least_0.7_on_every_development_match",
+    "minimum_precision": 0.8018018018018018,
+    "minimum_recall": 0.7699115044247787,
+    "minimum_f1": 0.8285714285714285
+  },
+  "frozen_temporal_policy": {
+    "selection_mode": "causal_constant_velocity",
+    "activation_threshold": 0.25,
+    "candidate_floor": 0.001,
+    "continuation_threshold": 0.08,
+    "maximum_displacement_px_per_sample": 60.0,
+    "nominal_frame_step": 5,
+    "maximum_gap_samples": 0,
+    "continuity_weight": 1.0,
+    "use_velocity": true
+  },
+  "validation_gate": {
+    "sequence": "SNGS-086",
+    "frame_stride": 5,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "qualification_only_no_parameter_selection",
+    "required_before_test_access": "passed"
+  },
+  "release_gate": {
+    "sequence": "SNGS-087",
+    "frame_stride": 5,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "one_shot_held_out_sequence",
+    "integration_requires_status": "passed"
+  },
+  "validation_access_status": "downloaded_not_qualified",
+  "test_access_status": "not_downloaded_not_inspected",
+  "data_policy": "SoccerNet assets and derived artifacts remain local under the dataset terms."
+}

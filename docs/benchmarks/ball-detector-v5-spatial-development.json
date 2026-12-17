@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v5-spatial-full-rate-policy",
+  "status": "passed",
+  "source": "development_only_not_release_evidence",
+  "selection_policy": "maximize_minimum_sequence_f1_subject_to_every_sequence_passing_precision_and_recall_gates",
+  "candidate_policy_count": 108,
+  "passing_policy_count": 6,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "maximum_center_error_px": 25.0,
+  "candidate_floor": 0.001,
+  "spatial_filter_policy": {
+    "pitch_margin_m": 0.0,
+    "maximum_homography_age_frames": 4,
+    "missing_calibration_policy": "preserve_candidates",
+    "calibration_sample_stride": 5
+  },
+  "selected_temporal_policy": {
+    "activation_threshold": 0.2,
+    "continuation_threshold": 0.001,
+    "continuity_weight": 1.0,
+    "maximum_displacement_px_per_sample": 160.0,
+    "maximum_gap_samples": 5,
+    "nominal_frame_step": 5,
+    "use_velocity": true
+  },
+  "sequence_metrics": [
+    {
+      "sequence": "SNGS-033-professional-replay",
+      "precision": 0.990909090909091,
+      "recall": 0.7266666666666667,
+      "f1": 0.8384615384615384,
+      "true_positives": 109,
+      "false_positives": 1,
+      "false_negatives": 41
+    },
+    {
+      "sequence": "SNGS-085",
+      "precision": 0.9553158705701078,
+      "recall": 0.9024745269286754,
+      "f1": 0.9281437125748502,
+      "true_positives": 620,
+      "false_positives": 29,
+      "false_negatives": 67
+    },
+    {
+      "sequence": "SNGS-086",
+      "precision": 0.948073701842546,
+      "recall": 0.8955696202531646,
+      "f1": 0.9210740439381611,
+      "true_positives": 566,
+      "false_positives": 31,
+      "false_negatives": 66
+    },
+    {
+      "sequence": "SNGS-087",
+      "precision": 0.9184149184149184,
+      "recall": 0.7680311890838206,
+      "f1": 0.8365180467091294,
+      "true_positives": 394,
+      "false_positives": 35,
+      "false_negatives": 119
+    },
+    {
+      "sequence": "SNGS-094",
+      "precision": 0.9287128712871288,
+      "recall": 0.8315602836879432,
+      "f1": 0.8774555659494854,
+      "true_positives": 469,
+      "false_positives": 36,
+      "false_negatives": 95
+    },
+    {
+      "sequence": "SNGS-095",
+      "precision": 0.8460111317254174,
+      "recall": 0.9344262295081968,
+      "f1": 0.8880233690360273,
+      "true_positives": 456,
+      "false_positives": 83,
+      "false_negatives": 32
+    },
+    {
+      "sequence": "SNGS-096",
+      "precision": 0.9051383399209486,
+      "recall": 0.9252525252525252,
+      "f1": 0.9150849150849152,
+      "true_positives": 458,
+      "false_positives": 48,
+      "false_negatives": 37
+    }
+  ],
+  "decision": "freeze_policy_before_downloading_sngs088_or_sngs089"
+}

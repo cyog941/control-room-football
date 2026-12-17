@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "run_id": "soccernet-sngs033-spatial-window-v4-temporal",
+  "sequence": "SNGS-033",
+  "evaluation": "causal_external_homography_temporal_recovery_with_track_continuity",
+  "maximum_temporal_age_frames": 5,
+  "minimum_projection_coverage": 0.5,
+  "minimum_continuity_tracks": 4,
+  "maximum_median_track_displacement_m": 5.0,
+  "frame_count": 30,
+  "direct_external_homography_frames": 25,
+  "motion_verified_temporal_frames": 5,
+  "frames_usable_before_recovery": 26,
+  "frames_usable_after_recovery": 30,
+  "recovered_frames": [
+    {
+      "frame_index": 696,
+      "temporal_age_frames": 1
+    },
+    {
+      "frame_index": 697,
+      "temporal_age_frames": 2
+    },
+    {
+      "frame_index": 698,
+      "temporal_age_frames": 3
+    },
+    {
+      "frame_index": 699,
+      "temporal_age_frames": 4
+    },
+    {
+      "frame_index": 708,
+      "temporal_age_frames": 1
+    }
+  ],
+  "pitch_mapping": {
+    "mapped_matches_before": 386,
+    "mapped_matches_after": 446,
+    "mapping_coverage_before": 0.8654708520179372,
+    "mapping_coverage_after": 1.0,
+    "median_error_m_after": 0.3617523686564099,
+    "p95_error_m_before": 2.0384328033410557,
+    "p95_error_m_after": 1.7263205810965272,
+    "within_5m_rate_after": 1.0
+  },
+  "ball_pitch_mapping": {
+    "mapped_image_matches_before": 17,
+    "mapped_image_matches_after": 21,
+    "median_pitch_error_m_after": 0.20376321140404038
+  },
+  "spatial_gate_after": {
+    "reference_state_recall": 0.7,
+    "possession_team_agreement": 0.8095238095238095,
+    "attack_potential_mae": 0.03311840230675158,
+    "defensive_stability_mae": 0.018922558094534653,
+    "sustainable_threat_mae": 0.028736418584068762,
+    "status": "passed"
+  },
+  "causality": "Each recovered frame uses only the last trusted calibration, continuing track positions, and image motion observed through the current frame.",
+  "status": "passed",
+  "limitations": [
+    "This is a bounded development-visible 30-frame professional replay, not a cross-match calibration benchmark.",
+    "Camera cuts reset continuity and recovery expires after five frames."
+  ]
+}

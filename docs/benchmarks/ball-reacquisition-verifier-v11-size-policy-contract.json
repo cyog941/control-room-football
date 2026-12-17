@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "ball-reacquisition-verifier-v11",
+  "base_contract_path": "docs/benchmarks/ball-reacquisition-verifier-v10-development-contract.json",
+  "base_contract_sha256": "26bf129b4603d32fdbc18c8fb4cf1ad09c6c447744ac2ddd6bdaee36f622a985",
+  "dataset_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v10-dataset.json",
+  "dataset_evidence_sha256": "9761acbaa9780ea9ad2b6a7defc2eb79b8393e1b6218b6353743757e6e68d0e6",
+  "development_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v10-development.json",
+  "development_evidence_sha256": "7fddce569e09927d97b32765c1749754b4c2cbea39b84c0bcff24b2833fb5cd0",
+  "source_development_status_required": "failed",
+  "probability_thresholds": [
+    0.05,
+    0.06,
+    0.07,
+    0.08,
+    0.09,
+    0.1,
+    0.11,
+    0.12,
+    0.13,
+    0.14,
+    0.15
+  ],
+  "minimum_normalized_candidate_areas": [
+    0.0,
+    0.000024112654320987653,
+    0.000048225308641975306,
+    0.00007233796296296296,
+    0.00009645061728395061,
+    0.00014467592592592592
+  ],
+  "candidate_area_policy": "bbox_area_divided_by_frame_area",
+  "selection_policy": "maximize_minimum_fold_recall_subject_to_every_fold_gates_then_pooled_f1",
+  "minimum_precision": 0.9,
+  "minimum_recall": 0.5,
+  "gate_scope": "every_fold_and_pooled_oof",
+  "final_training_epoch_policy": "median_cross_validation_best_epoch",
+  "qualification_sequence": "SNGS-080",
+  "test_sequence": "SNGS-083"
+}

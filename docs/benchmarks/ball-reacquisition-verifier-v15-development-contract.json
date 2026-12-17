@@ -1,0 +1,111 @@
+{
+  "candidate_dimension_floor": 1e-09,
+  "consensus_contract_path": "docs/benchmarks/ball-reacquisition-verifier-v14-consensus-contract.json",
+  "consensus_contract_sha256": "5557e665ca435b42ccda85360605754fad5c074a9b8697b02753c2845c3bae5e",
+  "data_policy": "SoccerNet assets and all derived frames, video, labels, candidates, calibration, manifests, rows, and checkpoints remain local under the dataset terms.",
+  "decision_thresholds": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "development_dataset_path": "docs/benchmarks/ball-reacquisition-verifier-v13-dataset.json",
+  "development_dataset_sha256": "f64d70d0707d98fd52129e75ef5ef4aa9780a065f3431b23756aa6b8b0c8bd51",
+  "development_groups": [
+    [
+      "SNGS-033",
+      "SNGS-085",
+      "SNGS-079",
+      "SNGS-080"
+    ],
+    [
+      "SNGS-086",
+      "SNGS-087",
+      "SNGS-084"
+    ],
+    [
+      "SNGS-088",
+      "SNGS-089",
+      "SNGS-090"
+    ],
+    [
+      "SNGS-091",
+      "SNGS-092",
+      "SNGS-093"
+    ],
+    [
+      "SNGS-094",
+      "SNGS-095",
+      "SNGS-096"
+    ],
+    [
+      "SNGS-081"
+    ]
+  ],
+  "experiment_id": "ball-reacquisition-verifier-v15",
+  "feature_names": [
+    "scratch_logit",
+    "pretrained_logit",
+    "log_normalized_candidate_area",
+    "normalized_image_y",
+    "perspective_interaction",
+    "absolute_log_aspect_ratio"
+  ],
+  "final_component_training_path": "docs/benchmarks/ball-reacquisition-verifier-v14-final-training.json",
+  "final_component_training_sha256": "858a76cecbcf528a89a667545d6a49907222cb005c7432a8b517c34cd7716257",
+  "gate_scope": "every_fold_and_pooled_oof",
+  "l2_penalty": 0.1,
+  "l2_scope": "weights_only_not_bias",
+  "loss": "balanced_binary_cross_entropy",
+  "minimum_precision": 0.9,
+  "minimum_recall": 0.65,
+  "model_type": "single_linear_layer_with_sigmoid",
+  "normalization_policy": "training_fold_population_mean_and_standard_deviation",
+  "normalized_area_floor": 1e-09,
+  "optimizer": "torch_lbfgs",
+  "optimizer_change_tolerance": 1e-12,
+  "optimizer_gradient_tolerance": 1e-09,
+  "optimizer_history_size": 20,
+  "optimizer_line_search": "strong_wolfe",
+  "optimizer_max_iterations": 200,
+  "predecessor_failure_path": "docs/benchmarks/ball-reacquisition-verifier-v14-failure-analysis.json",
+  "predecessor_failure_sha256": "97cf3875a763301691ca1776cba92939b9dbb29e1ae59d120bac6e76ec4066d7",
+  "predecessor_qualification_path": "docs/benchmarks/ball-reacquisition-verifier-v14-qualification.json",
+  "predecessor_qualification_sha256": "361e5548d0a788e64629e7080ca2b25c2c3fefd86188ea86e0fd53b004b78cc2",
+  "pretrained_checkpoint_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/final/pretrained.pt",
+  "pretrained_checkpoint_sha256": "e48381373cdab2ed908cb5b91c644672cd92d03fe6d1e7e03e427af3d4e5dc05",
+  "pretrained_cross_validation_path": "docs/benchmarks/ball-reacquisition-verifier-v13-cross-validation.json",
+  "pretrained_cross_validation_sha256": "c0569db12895d8f1b10e3915a5a65caa6126337ead944d86979d143f98062f22",
+  "probability_clip_maximum": 0.9999,
+  "probability_clip_minimum": 0.0001,
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "qualification_manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/qualification/SNGS-081-manifest.json.gz",
+  "qualification_manifest_sha256": "43d4ae36066baf4b63936fa272f50f5a5c6bdc41eddf9f8bfe15a52fb0f5216a",
+  "qualification_sequence": "SNGS-082",
+  "registration_policy": "lineage_features_optimizer_folds_and_gates_frozen_before_training",
+  "schema_version": "1.0",
+  "scratch_checkpoint_path": "artifacts/ball-training/ball-reacquisition-verifier-v14/final/scratch.pt",
+  "scratch_checkpoint_sha256": "5c558823eb1b939da8ef200ea732c5c425ffda68ba93356662cdf52cfb564d0f",
+  "scratch_cross_validation_path": "docs/benchmarks/ball-reacquisition-verifier-v12-cross-validation.json",
+  "scratch_cross_validation_sha256": "11262d63ec0d3d4998e372d21f85e43a67fb6fc681d94886da2894b8574d4a81",
+  "seed": 41,
+  "selection_policy": "maximize_minimum_fold_recall_then_pooled_f1_then_minimum_fold_precision_then_pooled_precision_then_threshold",
+  "test_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083",
+  "trainable_parameter_count": 7
+}

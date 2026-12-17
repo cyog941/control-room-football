@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "run_id": "yolo26n-p2-match-separated-v3-test",
+  "evaluation_policy": "one_shot_held_out_sequence",
+  "test_sequence": "SNGS-096",
+  "test_evidence_sha256": "e3dbab1bc1f5d86c22388313e7a8237fa1675efb3e7a94dc15476abdcc220e8a",
+  "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+  "threshold_evidence_sha256": "ac45dffb2fd217461afe3fef8fc14f428acde4e0c884462c97901dc90e4fa53b",
+  "dataset_manifest_sha256": "0b1cc589127a66e7d5c42a9ade6faa226f408dea225e87b7357fec44b1c6ccd9",
+  "frozen_threshold": 0.08136949688196182,
+  "maximum_center_error_px": 25.0,
+  "minimum_full_frame_precision": 0.8,
+  "minimum_full_frame_recall": 0.7,
+  "full_frame_metrics": {
+    "frame_count": 150,
+    "ground_truth_ball_frames": 99,
+    "true_positives": 84,
+    "false_positives": 23,
+    "false_negatives": 15,
+    "precision": 0.7850467289719626,
+    "recall": 0.8484848484848485,
+    "f1": 0.8155339805825242,
+    "end_to_end_ms_per_frame": 68.49426222664381
+  },
+  "tile_metrics": {
+    "image_count": 900,
+    "instance_count": 201,
+    "precision_at_best_f1": 0.8419784790618952,
+    "recall_at_best_f1": 0.7064676616915423,
+    "map50": 0.766955479270028,
+    "map50_95": 0.45521451056325646,
+    "inference_ms_per_image": 10.278833468910307
+  },
+  "temporal_config": {
+    "activation_threshold": 0.08136949688196182,
+    "continuation_threshold": 0.03,
+    "maximum_displacement_px_per_sample": 120.0,
+    "nominal_frame_step": 5,
+    "maximum_gap_samples": 0,
+    "continuity_weight": 1.0,
+    "use_velocity": true
+  },
+  "status": "failed",
+  "reasons": [
+    "full_frame_precision_below_threshold"
+  ],
+  "release_decision": "not_integrated",
+  "v2_to_v3_full_frame_change": {
+    "precision": 0.01974060652298304,
+    "recall": 0.18476803432555644,
+    "f1": 0.10463350664887494
+  },
+  "data_policy": "SoccerNet assets and derived artifacts remain local under the dataset terms."
+}

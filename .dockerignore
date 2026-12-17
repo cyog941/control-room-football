@@ -1,0 +1,11 @@
+.git
+.venv
+.worktrees
+.playwright-cli
+artifacts
+data/raw
+data/processed
+dist
+models
+__pycache__
+*.pyc

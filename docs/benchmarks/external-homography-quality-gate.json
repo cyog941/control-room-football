@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "run_id": "soccernet-sngs033-spatial-window-v4",
+  "sequence": "SNGS-033",
+  "evaluation": "external_homography_projection_coverage_gate",
+  "minimum_projection_coverage": 0.5,
+  "frame_count": 30,
+  "frames_usable_before_gate": 30,
+  "frames_usable_after_gate": 26,
+  "withheld_frame_indices": [
+    696,
+    697,
+    698,
+    699
+  ],
+  "withheld_reason": "projection_coverage_below_threshold",
+  "publication_policy": "Unusable frames retain image detections but publish no pitch coordinates.",
+  "status": "passed",
+  "limitations": [
+    "This gate withholds unreliable tactical mapping; it does not recover a missing or corrupt camera calibration.",
+    "Recovery requires a separately validated causal calibration-continuity policy."
+  ]
+}

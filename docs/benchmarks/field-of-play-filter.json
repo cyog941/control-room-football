@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "evaluation": "calibration_aware_field_filter",
+  "source": {
+    "dataset": "MUVY v1.0",
+    "clip": "soccer_event_08_cam_01",
+    "frame_index": 0,
+    "sha256": "64ee149d9f77966d93f4289841bcba2de74a1bc93ccdef3baf41f28777c996f4"
+  },
+  "models": {
+    "players_sha256": "75b09c377fbf9d0791d23f6cfb689f5aed6eaa43a6818bd1fb884cf7507fffaf",
+    "pitch_sha256": "28f68f7c4056d6d9b137efd2e7ab5f3c494039380c63831649126ced25628b36",
+    "ball_sha256": "678fbad05134f19c5094cb8d273812ec9c6691228180d46832551ecf99ed2912"
+  },
+  "device": "mps",
+  "before": {
+    "published_objects": 11,
+    "mapped_objects": 7,
+    "mapped_object_share": 0.6363636363636364,
+    "visible_control_players": 6,
+    "team_zero_control_share": 0.08449765161216925,
+    "team_zero_voronoi_share": 0.014853529028889622
+  },
+  "after": {
+    "published_objects": 7,
+    "mapped_objects": 7,
+    "mapped_object_share": 1.0,
+    "field_detections_removed": 4,
+    "visible_control_players": 6,
+    "team_zero_control_share": 0.08449765161216925,
+    "team_zero_voronoi_share": 0.014853529028889622
+  },
+  "status": "passed",
+  "limitations": [
+    "This is a one-frame regression benchmark, not a population-level detection precision estimate.",
+    "The filter activates only after calibration and projection coverage pass; it removed nothing from the separate 12-frame MUVY detection sample because those frames did not pass calibration.",
+    "Out-of-field image detections remain available when calibration is unreliable so the system does not convert a weak map into false filtering confidence."
+  ]
+}

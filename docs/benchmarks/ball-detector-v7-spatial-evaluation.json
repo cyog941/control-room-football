@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "run_id": "yolo26n-p2-match-separated-v7-spatial-one-shot-test",
+  "phase": "test",
+  "experiment_id": "yolo26n-p2-match-separated-v7-spatial-full-rate-policy",
+  "sequence": "SNGS-093",
+  "status": "passed",
+  "reasons": [],
+  "frame_stride": 1,
+  "candidate_floor": 0.001,
+  "maximum_detections": 50,
+  "minimum_full_frame_precision": 0.8,
+  "minimum_full_frame_recall": 0.7,
+  "full_frame_metrics": {
+    "frame_count": 750,
+    "ground_truth_ball_frames": 613,
+    "threshold": 0.05,
+    "true_positives": 555,
+    "false_positives": 24,
+    "false_negatives": 58,
+    "precision": 0.9585492227979274,
+    "recall": 0.9053833605220228,
+    "f1": 0.9312080536912751,
+    "end_to_end_ms_per_frame": 70.30858322264005
+  },
+  "temporal_config": {
+    "activation_threshold": 0.05,
+    "continuation_threshold": 0.001,
+    "continuity_weight": 1.0,
+    "maximum_displacement_px_per_sample": 120.0,
+    "maximum_gap_samples": 2,
+    "nominal_frame_step": 5,
+    "use_velocity": true
+  },
+  "spatial_filter_policy": {
+    "pitch_margin_m": 0.0,
+    "maximum_homography_age_frames": 4,
+    "missing_calibration_policy": "preserve_candidates",
+    "minimum_calibration_sample_coverage": 0.9
+  },
+  "calibration_sample_coverage": 0.9733333333333334,
+  "calibration_projection_count": 146,
+  "contract_sha256": "93e5b4c4a1211a7d9e76f9a41f378a5dcb9fb7bcb883e509b49eee4e7fce5b56",
+  "development_evidence_sha256": "5825e03ca0b44bf7d09a3dd929b373f9463185b420eae228536e67ac26cab040",
+  "qualification_evidence_sha256": "e76831e2ade23756ac48bef4c3af599eb90be4160615ecead75c9010ecf75c7e",
+  "public_qualification_record_sha256": "050baba3ebb70b0bc0e4589402e0b081371be929e0ad130c93eba01828e81d32",
+  "training_evidence_sha256": "73704ea8d6b6c2468b225918d4fd6b22d54aa6e25959109282bb1b0c2334f8b6",
+  "checkpoint_sha256": "3b77d865e339c049b972fa6756b2c462bec43fd2a8674e035e1266cb3ad3f7fd",
+  "homography_sha256": "552835d5dbbf7b24c2de7fd428e3d1d4299adc7f6782267ebbdbcb3df31e8fc6",
+  "source_video_sha256": "b717df2bffcecb5d4792a53d8049ca258f4f1b79c91c037b313139d0771d10ea",
+  "local_evidence_sha256": "d6a670c1537e4292fe4587915d10ee100a9a4608655487faf6c3cdede496c6d3",
+  "integration_decision": "passed_unchanged_release_gate_authorized_for_product_integration"
+}

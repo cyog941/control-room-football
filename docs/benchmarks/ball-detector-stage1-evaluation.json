@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "run_id": "yolo26n-p2-stage1",
+  "dataset": "SoccerNet Game State",
+  "dataset_version": "1.3",
+  "sequence": "SNGS-033",
+  "architecture": "YOLO26n P2",
+  "checkpoint_selection": "validation_mAP50-95",
+  "selected_validation": {
+    "epoch": 9,
+    "precision": 0.77196,
+    "recall": 0.49286,
+    "map50": 0.50067,
+    "map50_95": 0.22507
+  },
+  "chronological_test": {
+    "images": 906,
+    "ball_instances": 223,
+    "precision": 0.00101010101010101,
+    "recall": 0.008968609865470852,
+    "map50": 1.3850415512465375e-05,
+    "map50_95": 2.6737013450609703e-06,
+    "mean_inference_ms_per_tile": 13.899951019809041,
+    "status": "failed"
+  },
+  "distribution_evidence": {
+    "training_ball_center_x_range_px": [
+      1255.5,
+      1916.5
+    ],
+    "training_ball_center_y_range_px": [
+      278.0,
+      516.0
+    ],
+    "test_ball_center_x_range_px": [
+      633.0,
+      1216.5
+    ],
+    "test_ball_center_y_range_px": [
+      319.5,
+      709.0
+    ],
+    "training_positive_tile_mean_origin_px": [
+      1070.0,
+      165.6
+    ],
+    "training_hard_negative_tile_mean_origin_px": [
+      434.8,
+      6.2
+    ]
+  },
+  "diagnosis": "The single-sequence chronological split retained strong temporal and camera correlation. Validation performance came primarily from frames adjacent to training, while the detector failed after play moved into a new broadcast framing and ball-contact regime.",
+  "decision": "Do not integrate this checkpoint. Replace the data protocol with full-grid training and complete-sequence train, validation, and test isolation.",
+  "test_reuse_policy": "SNGS-033 is development-visible after this evaluation and cannot support a new untouched-generalization claim."
+}

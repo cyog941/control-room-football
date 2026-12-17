@@ -1,0 +1,159 @@
+{
+  "contract_path": "docs/benchmarks/ball-reacquisition-verifier-v12-development-contract.json",
+  "contract_sha256": "53fca4493255ef147a9190edc43c26b3f8f7c6c9afb92abc2199306a4748914d",
+  "data_policy": "Manifests contain metadata only. SoccerNet frames and derived candidate artifacts remain local under the dataset terms.",
+  "example_count": 8033,
+  "experiment_id": "ball-reacquisition-verifier-v12",
+  "positive_count": 7533,
+  "positive_reacquisition_event_count": 200,
+  "reacquisition_event_count": 257,
+  "schema_version": "1.0",
+  "source_count": 16,
+  "sources": [
+    {
+      "example_count": 102,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-033.json.gz",
+      "manifest_sha256": "bb384dae96fbd597c815da33c9ff321074aaba279a09bf3a390b7e801872e24d",
+      "positive_count": 99,
+      "positive_reacquisition_event_count": 3,
+      "reacquisition_event_count": 5,
+      "sequence": "SNGS-033"
+    },
+    {
+      "example_count": 630,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-085.json.gz",
+      "manifest_sha256": "d4820acf699c980de05d7c93b1f2df0601fd35eb245320263e5c820583a444c2",
+      "positive_count": 620,
+      "positive_reacquisition_event_count": 19,
+      "reacquisition_event_count": 20,
+      "sequence": "SNGS-085"
+    },
+    {
+      "example_count": 579,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-079.json.gz",
+      "manifest_sha256": "8221aa5c7bab1bff046cf22fd5b31bc32bcbcf02e692f6111774ea8bbcd32946",
+      "positive_count": 567,
+      "positive_reacquisition_event_count": 2,
+      "reacquisition_event_count": 3,
+      "sequence": "SNGS-079"
+    },
+    {
+      "example_count": 605,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-080.json.gz",
+      "manifest_sha256": "1610c70416dd438cf871f37a05e44ac94c4f91456256cf1428e7f2fee4e75e82",
+      "positive_count": 391,
+      "positive_reacquisition_event_count": 8,
+      "reacquisition_event_count": 20,
+      "sequence": "SNGS-080"
+    },
+    {
+      "example_count": 550,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-086.json.gz",
+      "manifest_sha256": "33c6634b8d2442acb2654408d58642892dbfe9a2454f4f2772bbfd18f754d147",
+      "positive_count": 525,
+      "positive_reacquisition_event_count": 28,
+      "reacquisition_event_count": 36,
+      "sequence": "SNGS-086"
+    },
+    {
+      "example_count": 477,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-087.json.gz",
+      "manifest_sha256": "ba3006070c6225a909dd94fb2be6cd4cd827d5f6aafbe84d43534e9c44adf78f",
+      "positive_count": 439,
+      "positive_reacquisition_event_count": 13,
+      "reacquisition_event_count": 19,
+      "sequence": "SNGS-087"
+    },
+    {
+      "example_count": 477,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-084.json.gz",
+      "manifest_sha256": "f1e01d749941d80699e051ffc7dc136db4e98c86833bdfca402f191ab85e1d61",
+      "positive_count": 452,
+      "positive_reacquisition_event_count": 12,
+      "reacquisition_event_count": 15,
+      "sequence": "SNGS-084"
+    },
+    {
+      "example_count": 556,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-088.json.gz",
+      "manifest_sha256": "cdebb80d8bb5cc27c2497c151091ba1b1ba107d73450e05330e6f4d2fa933d34",
+      "positive_count": 545,
+      "positive_reacquisition_event_count": 12,
+      "reacquisition_event_count": 13,
+      "sequence": "SNGS-088"
+    },
+    {
+      "example_count": 556,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-089.json.gz",
+      "manifest_sha256": "6ea11f6adca8e2608f8e82cd1cd82f95c4edd23427742fbb2a15254a95041231",
+      "positive_count": 529,
+      "positive_reacquisition_event_count": 12,
+      "reacquisition_event_count": 15,
+      "sequence": "SNGS-089"
+    },
+    {
+      "example_count": 266,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-090.json.gz",
+      "manifest_sha256": "6fb20164e9411363132d8674db21924ff95c358b24064e7e3702b3ef3c1ce53b",
+      "positive_count": 245,
+      "positive_reacquisition_event_count": 8,
+      "reacquisition_event_count": 9,
+      "sequence": "SNGS-090"
+    },
+    {
+      "example_count": 584,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-091.json.gz",
+      "manifest_sha256": "52c40b755b716dcf6359b5e90c6b63e201d5fd17f0dbbfe2912324e189a965a6",
+      "positive_count": 560,
+      "positive_reacquisition_event_count": 10,
+      "reacquisition_event_count": 15,
+      "sequence": "SNGS-091"
+    },
+    {
+      "example_count": 605,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-092.json.gz",
+      "manifest_sha256": "e4cb21630d54cf489292e9ae0aeb3f3cb61bee48273d68f16c79453fcc56b22b",
+      "positive_count": 595,
+      "positive_reacquisition_event_count": 24,
+      "reacquisition_event_count": 25,
+      "sequence": "SNGS-092"
+    },
+    {
+      "example_count": 575,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-093.json.gz",
+      "manifest_sha256": "15bc4d59b3d648a943bd7aa5eb098cd2bac8a21a41eeee0abf93caff6ede3bd8",
+      "positive_count": 564,
+      "positive_reacquisition_event_count": 12,
+      "reacquisition_event_count": 14,
+      "sequence": "SNGS-093"
+    },
+    {
+      "example_count": 518,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-094.json.gz",
+      "manifest_sha256": "b64b8654fdca87ae43f1118042205b38240a8f1f5cc0de4493f3adc78a45ad72",
+      "positive_count": 469,
+      "positive_reacquisition_event_count": 22,
+      "reacquisition_event_count": 32,
+      "sequence": "SNGS-094"
+    },
+    {
+      "example_count": 464,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-095.json.gz",
+      "manifest_sha256": "f162db23de434587c00cbd33a90ce21e384a44ef5497a1849b18125a85bdb979",
+      "positive_count": 454,
+      "positive_reacquisition_event_count": 7,
+      "reacquisition_event_count": 7,
+      "sequence": "SNGS-095"
+    },
+    {
+      "example_count": 489,
+      "manifest_path": "artifacts/ball-training/ball-reacquisition-verifier-v12/development/manifests/SNGS-096.json.gz",
+      "manifest_sha256": "7d938b1ce94fcb4600103c552d4cf6540f638980dc57b28c97f768512c13c5b2",
+      "positive_count": 479,
+      "positive_reacquisition_event_count": 8,
+      "reacquisition_event_count": 9,
+      "sequence": "SNGS-096"
+    }
+  ],
+  "status": "development_dataset_built"
+}

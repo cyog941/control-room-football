@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "ball-reacquisition-verifier-v13",
+  "status": "failed_development_not_qualified",
+  "cross_validation_path": "docs/benchmarks/ball-reacquisition-verifier-v13-cross-validation.json",
+  "cross_validation_sha256": "c0569db12895d8f1b10e3915a5a65caa6126337ead944d86979d143f98062f22",
+  "fixed_policy_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v13-fixed-policy-development.json",
+  "fixed_policy_evidence_sha256": "654771ae76363195ea8dcf3fcca003b0487e0040bf276812471cc73ee67ae05c",
+  "qualification_sequence": "SNGS-081",
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083",
+  "test_access_status": "not_downloaded_not_inspected",
+  "observed_gate": {
+    "pooled_precision": 0.8691099476439791,
+    "pooled_recall": 0.83,
+    "minimum_every_fold_precision": 0.75,
+    "minimum_every_fold_recall": 0.6415094339622641,
+    "failed_fold_indices": [
+      0,
+      1,
+      4
+    ],
+    "failed_reasons": [
+      "pooled_precision_below_gate",
+      "fold_1_precision_below_gate",
+      "fold_2_precision_below_gate",
+      "fold_5_precision_below_gate"
+    ]
+  },
+  "training_runtime": {
+    "device": "mps",
+    "best_epochs": [
+      2,
+      5,
+      2,
+      2,
+      4
+    ],
+    "model_parameters": 964129,
+    "all_parameters_fine_tuned": true,
+    "measured_process_rss_kib_during_training": 830752
+  },
+  "error_audit": {
+    "false_accept_count": 25,
+    "false_reject_count": 34,
+    "persistent_semantic_false_accepts_include": [
+      {
+        "sequence": "SNGS-080",
+        "source_frame_index": 206,
+        "visual_audit_category": "player_head_like_detail"
+      },
+      {
+        "sequence": "SNGS-087",
+        "source_frame_index": 585,
+        "visual_audit_category": "goalkeeper_body_detail"
+      }
+    ],
+    "boundary_label_false_accepts_include": [
+      {
+        "sequence": "SNGS-091",
+        "source_frame_index": 351,
+        "ground_truth_center_error_px": 30.3
+      },
+      {
+        "sequence": "SNGS-093",
+        "source_frame_index": 302,
+        "ground_truth_center_error_px": 31.9
+      },
+      {
+        "sequence": "SNGS-094",
+        "source_frame_index": 81,
+        "ground_truth_center_error_px": 29.1
+      },
+      {
+        "sequence": "SNGS-096",
+        "source_frame_index": 681,
+        "ground_truth_center_error_px": 29.4
+      }
+    ]
+  },
+  "diagnosis": "The pretrained dual-scale verifier is not a reliable standalone replacement for the scratch verifier under the carried-forward probability rule. Its errors are complementary, however: requiring agreement between the independently trained scratch and pretrained out-of-fold models removes most architecture-specific false accepts while preserving useful recall.",
+  "next_experiment_requirements": [
+    "Keep the v12 and v13 match folds, labels, temporal truth policy, normalized size floor, and every-fold gates unchanged.",
+    "Evaluate an explicit consensus rule using only paired v12 and v13 out-of-fold predictions.",
+    "Freeze the candidate consensus threshold grid and selection rule before producing formal ensemble evidence.",
+    "Select for maximum minimum-fold recall subject to every-fold precision and recall gates, then pooled F1.",
+    "Do not access SNGS-081 or SNGS-083 unless the consensus development gate passes and final component training is completed from the frozen lineage."
+  ],
+  "prohibited_actions": [
+    "Do not promote the standalone v13 model.",
+    "Do not treat lower validation loss as evidence that the precision gate passed.",
+    "Do not access qualification or test assets while ensemble development remains unfrozen."
+  ]
+}

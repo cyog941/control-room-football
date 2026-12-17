@@ -1,0 +1,23 @@
+{
+  "base_policy_contract_path": "docs/benchmarks/ball-detector-v7-spatial-policy-contract.json",
+  "base_policy_contract_sha256": "93e5b4c4a1211a7d9e76f9a41f378a5dcb9fb7bcb883e509b49eee4e7fce5b56",
+  "experiment_id": "ball-reacquisition-v8-development",
+  "maximum_center_error_px": 25.0,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "reacquisition_thresholds": [
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "schema_version": "1.0",
+  "source_contract_path": "docs/benchmarks/ball-occlusion-v1-development-contract.json",
+  "source_contract_sha256": "4e4353014aeaef7b02f4b8b9e9d9767d8a0a29f83702eed3379070c73bd461e9"
+}

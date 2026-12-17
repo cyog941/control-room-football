@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "dataset": "SoccerNet Game State",
+  "sequence": "SNGS-033",
+  "dataset_version": "1.3",
+  "status": "passed",
+  "image_matches": 2077,
+  "classified_matches": 2077,
+  "classification_coverage": 1.0,
+  "permutation_invariant_accuracy": 0.9995185363505056,
+  "team_zero_label": "right",
+  "reasons": []
+}

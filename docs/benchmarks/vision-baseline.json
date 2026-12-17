@@ -1,0 +1,10 @@
+{
+  "calibration_median_error_m": 0.4,
+  "coordinate_jitter_m": 0.408248290463863,
+  "detection_precision": 0.8,
+  "detection_recall": 0.8,
+  "identity_switches": 1,
+  "processing_fps": 25.0,
+  "team_accuracy": 0.875,
+  "usable_frame_coverage": 0.8
+}

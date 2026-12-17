@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v7-broader-match-training",
+  "status": "training_complete_policy_not_frozen",
+  "integration_status": "not_integrated",
+  "contract_path": "docs/benchmarks/ball-detector-v7-training-contract.json",
+  "contract_sha256": "fe111424f8815f88a907b81939611dc6585fc2cb5e05a5b77f4ab7bc98df2009",
+  "dataset_isolation_evidence_path": "docs/benchmarks/ball-detector-v7-dataset-isolation.json",
+  "dataset_isolation_evidence_sha256": "fcb5df334b7c59906f9617366c11fa68f9910022c337e9502394275fcb59d5eb",
+  "local_training_evidence_path": "artifacts/ball-training/yolo26n-p2-match-separated-v7/training-evidence.json",
+  "local_training_evidence_sha256": "73704ea8d6b6c2468b225918d4fd6b22d54aa6e25959109282bb1b0c2334f8b6",
+  "dataset_manifest_sha256": "7da7770a4588ccec9ae094d7b3c9171fd3f84061e52b1c8bad0459bca06e060d",
+  "initial_checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+  "initialization_mode": "checkpoint_continue",
+  "full_weight_transfer": "902/902",
+  "selected_checkpoint_sha256": "3b77d865e339c049b972fa6756b2c462bec43fd2a8674e035e1266cb3ad3f7fd",
+  "checkpoint_selection": "validation_mAP50-95",
+  "epochs_requested": 20,
+  "epochs_completed": 14,
+  "early_stopping_patience": 7,
+  "selected_validation": {
+    "sequence": "SNGS-091",
+    "epoch": 7,
+    "tile_image_count": 900,
+    "ball_instance_count": 216,
+    "precision": 0.76993,
+    "recall": 0.53704,
+    "map50": 0.63381,
+    "map50_95": 0.28126
+  },
+  "release_boundary": {
+    "tile_metrics_are_not_release_metrics": true,
+    "full_frame_policy_status": "not_selected",
+    "qualification_sequence": "SNGS-092",
+    "qualification_asset_status": "not_downloaded_not_inspected",
+    "test_sequence": "SNGS-093",
+    "test_asset_status": "not_downloaded_not_inspected",
+    "test_status": "not_evaluated"
+  },
+  "hardware": "Apple M4, 16 GB unified memory, MPS",
+  "dependency_versions": {
+    "opencv-python-headless": "4.13.0.92",
+    "supervision": "0.27.0.post2",
+    "torch": "2.13.0",
+    "ultralytics": "8.4.104"
+  },
+  "data_policy": "SoccerNet assets, derived crops, candidate caches, and trained checkpoints remain local under the dataset terms."
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.1",
+  "evaluation": "chronological_cross_match_replay",
+  "profile_run_id": "liverpool-pre-arsenal-2004-profile",
+  "profile_match_ids": [
+    "3749253"
+  ],
+  "profile_latest_match_date": "2003-10-04",
+  "replay_run_id": "arsenal-liverpool-2004",
+  "replay_match_id": "3749448",
+  "replay_match_date": "2004-04-09",
+  "event_count": 3032,
+  "sample_every_events": 25,
+  "hypothesis_route": "box_access",
+  "scan_hits": {
+    "sterile_control": 43,
+    "key_player_involvement_shift": 3,
+    "neutralization_confirmation": 20,
+    "defensive_block_change": 36,
+    "progression_route_shift": 18,
+    "press_bypass": 5
+  },
+  "unique_condition_counts": {
+    "sterile_control": 1,
+    "progression_route_shift": 4,
+    "press_bypass": 1,
+    "neutralization_confirmation": 1,
+    "key_player_involvement_shift": 1,
+    "defensive_block_change": 1
+  },
+  "first_condition": {
+    "sterile_control": {
+      "alert_type": "sterile_control",
+      "alert_id": "sterile_control:3749448",
+      "sequence": 175,
+      "minute": 6.01,
+      "baseline": 0.01,
+      "current_value": 0.0,
+      "sample_size": 5,
+      "supporting_possession_count": 5,
+      "title": "Possession is not becoming threat"
+    },
+    "progression_route_shift": {
+      "alert_type": "progression_route_shift",
+      "alert_id": "progression_route_shift:Liverpool:circulation",
+      "sequence": 600,
+      "minute": 18.01,
+      "baseline": 0.3333333333333333,
+      "current_value": 0.6,
+      "sample_size": 5,
+      "supporting_possession_count": 3,
+      "title": "Liverpool's possession route has shifted toward circulation"
+    },
+    "press_bypass": {
+      "alert_type": "press_bypass",
+      "alert_id": "press_bypass:Liverpool",
+      "sequence": 2425,
+      "minute": 73.47,
+      "baseline": 0.2361111111111111,
+      "current_value": 0.5,
+      "sample_size": 10,
+      "supporting_possession_count": 5,
+      "title": "Liverpool are bypassing pressure more often"
+    },
+    "neutralization_confirmation": {
+      "alert_type": "neutralization_confirmation",
+      "alert_id": "neutralization_confirmation:Liverpool",
+      "sequence": 500,
+      "minute": 15.13,
+      "baseline": 0.02,
+      "current_value": 0.0,
+      "sample_size": 11,
+      "supporting_possession_count": 11,
+      "title": "Liverpool's threat remains contained"
+    },
+    "key_player_involvement_shift": {
+      "alert_type": "key_player_involvement_shift",
+      "alert_id": "key_player_involvement_shift:Liverpool:15659",
+      "sequence": 475,
+      "minute": 14.41,
+      "baseline": 0.030303030303030304,
+      "current_value": 0.1826086956521739,
+      "sample_size": 115,
+      "supporting_possession_count": 6,
+      "title": "Emile Heskey's involvement has risen"
+    },
+    "defensive_block_change": {
+      "alert_type": "defensive_block_change",
+      "alert_id": "defensive_block_change:Liverpool",
+      "sequence": 575,
+      "minute": 17.46,
+      "baseline": 47.775,
+      "current_value": 30.66875,
+      "sample_size": 10,
+      "supporting_possession_count": 5,
+      "title": "Liverpool's defensive-action zone has shifted"
+    }
+  },
+  "alert_types_absent": [
+    "transition_exposure",
+    "set_piece_pattern_shift"
+  ],
+  "limitations": [
+    "Rules are sampled at the configured event interval, so shorter states between sampled sequences may be absent.",
+    "Alert firing is not analyst precision; each condition still requires event or video review.",
+    "The result evaluates deterministic replay behavior and does not establish causal tactical effects."
+  ]
+}

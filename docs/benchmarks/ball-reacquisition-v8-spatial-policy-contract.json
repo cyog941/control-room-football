@@ -1,0 +1,58 @@
+{
+  "calibration_lineage": {
+    "calibration_frame_stride": 5,
+    "checkout_commit": "8c87391d6f4ea40c5e4d65e61529916c7a49ce62",
+    "keypoint_weights_sha256": "7ea78fa76aaf94976a8eca428d6e3c59697a93430cba1a4603e20284b61f5113",
+    "line_weights_sha256": "d72f4ed71734a2e3df9fa084f666e9b8adaef21bf69bac8952d6d3f970ff7455",
+    "provider": "PnLCalib external research comparator"
+  },
+  "development_selection_evidence": {
+    "path": "docs/benchmarks/ball-reacquisition-v8-development.json",
+    "sha256": "eab5176f39a3ca5a32382aac9031c204ca62b124931681703f53455ffd280f95"
+  },
+  "experiment_id": "ball-reacquisition-v8-spatial-policy",
+  "frozen_temporal_policy": {
+    "activation_threshold": 0.05,
+    "candidate_floor": 0.001,
+    "continuation_threshold": 0.001,
+    "continuity_weight": 1.0,
+    "maximum_displacement_px_per_sample": 120.0,
+    "maximum_gap_samples": 2,
+    "nominal_frame_step": 5,
+    "reacquisition_threshold": 0.075,
+    "selection_mode": "causal_constant_velocity_with_confident_reacquisition",
+    "use_velocity": true
+  },
+  "maximum_detections": 50,
+  "model_lineage": {
+    "checkpoint_sha256": "3b77d865e339c049b972fa6756b2c462bec43fd2a8674e035e1266cb3ad3f7fd",
+    "training_evidence_sha256": "73704ea8d6b6c2468b225918d4fd6b22d54aa6e25959109282bb1b0c2334f8b6",
+    "training_run_id": "yolo26n-p2-match-separated-v7"
+  },
+  "release_gate": {
+    "frame_stride": 1,
+    "integration_requires_status": "passed",
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "one_shot_held_out_sequence",
+    "sequence": "SNGS-098"
+  },
+  "schema_version": "1.0",
+  "spatial_filter_policy": {
+    "maximum_homography_age_frames": 4,
+    "minimum_calibration_sample_coverage": 0.9,
+    "missing_calibration_policy": "preserve_candidates",
+    "pitch_margin_m": 0.0
+  },
+  "tile_size": 640,
+  "validation_gate": {
+    "frame_stride": 1,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "qualification_only_no_parameter_selection",
+    "required_before_test_access": "passed",
+    "sequence": "SNGS-097"
+  }
+}

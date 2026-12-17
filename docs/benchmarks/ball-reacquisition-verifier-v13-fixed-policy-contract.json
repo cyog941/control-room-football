@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "ball-reacquisition-verifier-v13",
+  "development_contract_path": "docs/benchmarks/ball-reacquisition-verifier-v13-development-contract.json",
+  "development_contract_sha256": "fb0c1ec2d0ad2892a84841fb6d61f6dded38707df5f7dbf94662733f7311bc1f",
+  "dataset_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v13-dataset.json",
+  "dataset_evidence_sha256": "f64d70d0707d98fd52129e75ef5ef4aa9780a065f3431b23756aa6b8b0c8bd51",
+  "predecessor_policy_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v12-fixed-policy-contract.json",
+  "predecessor_policy_evidence_sha256": "025872dfa2007d61f95d19edaf2b968f00a4209923aec0b617fa74f7eeecba8d",
+  "probability_threshold": 0.07,
+  "minimum_normalized_candidate_area": 0.00007233796296296296,
+  "candidate_area_policy": "bbox_area_divided_by_frame_area",
+  "policy": "carried_forward_unchanged_no_selection",
+  "minimum_precision": 0.9,
+  "minimum_recall": 0.5,
+  "gate_scope": "every_fold_and_pooled_oof",
+  "final_training_epoch_policy": "median_cross_validation_best_epoch",
+  "qualification_sequence": "SNGS-081",
+  "test_sequence": "SNGS-083",
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "test_access_status": "not_downloaded_not_inspected"
+}

@@ -1,0 +1,103 @@
+{
+  "best_epochs": [
+    2,
+    5,
+    2,
+    2,
+    4
+  ],
+  "cross_validation_path": "docs/benchmarks/ball-reacquisition-verifier-v13-cross-validation.json",
+  "cross_validation_sha256": "c0569db12895d8f1b10e3915a5a65caa6126337ead944d86979d143f98062f22",
+  "decision_policy": "carried_forward_unchanged_no_selection",
+  "experiment_id": "ball-reacquisition-verifier-v13",
+  "final_training_epoch_policy": "median_cross_validation_best_epoch",
+  "final_training_epochs": 2,
+  "gate_scope": "every_fold_and_pooled_oof",
+  "limitations": [
+    "The fixed carried-forward policy was not selected on ball-reacquisition-verifier-v13 outputs.",
+    "A failed every-fold gate forbids qualification access.",
+    "Causal integration remains unqualified."
+  ],
+  "minimum_precision": 0.9,
+  "minimum_recall": 0.5,
+  "policy_contract_path": "docs/benchmarks/ball-reacquisition-verifier-v13-fixed-policy-contract.json",
+  "policy_contract_sha256": "9b8968c15e4c81e04638fee8bcdf91a42c64a09e04cca03890db99c6d4399576",
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "qualification_sequence": "SNGS-081",
+  "reasons": [
+    "pooled_precision_below_gate",
+    "fold_1_precision_below_gate",
+    "fold_2_precision_below_gate",
+    "fold_5_precision_below_gate"
+  ],
+  "schema_version": "1.0",
+  "score": {
+    "folds": [
+      {
+        "f1": 0.8333333333333334,
+        "false_negatives": 2,
+        "false_positives": 10,
+        "precision": 0.75,
+        "recall": 0.9375,
+        "threshold": 0.5,
+        "true_negatives": 6,
+        "true_positives": 30
+      },
+      {
+        "f1": 0.7472527472527473,
+        "false_negatives": 19,
+        "false_positives": 4,
+        "precision": 0.8947368421052632,
+        "recall": 0.6415094339622641,
+        "threshold": 0.5,
+        "true_negatives": 13,
+        "true_positives": 34
+      },
+      {
+        "f1": 0.8852459016393444,
+        "false_negatives": 5,
+        "false_positives": 2,
+        "precision": 0.9310344827586207,
+        "recall": 0.84375,
+        "threshold": 0.5,
+        "true_negatives": 3,
+        "true_positives": 27
+      },
+      {
+        "f1": 0.9213483146067417,
+        "false_negatives": 5,
+        "false_positives": 2,
+        "precision": 0.9534883720930233,
+        "recall": 0.8913043478260869,
+        "threshold": 0.5,
+        "true_negatives": 6,
+        "true_positives": 41
+      },
+      {
+        "f1": 0.8717948717948718,
+        "false_negatives": 3,
+        "false_positives": 7,
+        "precision": 0.8292682926829268,
+        "recall": 0.918918918918919,
+        "threshold": 0.5,
+        "true_negatives": 4,
+        "true_positives": 34
+      }
+    ],
+    "minimum_normalized_candidate_area": 7.233796296296296e-05,
+    "pooled": {
+      "f1": 0.8491048593350383,
+      "false_negatives": 34,
+      "false_positives": 25,
+      "precision": 0.8691099476439791,
+      "recall": 0.83,
+      "threshold": 0.5,
+      "true_negatives": 32,
+      "true_positives": 166
+    },
+    "probability_threshold": 0.07
+  },
+  "status": "failed",
+  "test_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083"
+}

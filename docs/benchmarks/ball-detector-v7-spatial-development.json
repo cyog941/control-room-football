@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v7-spatial-development",
+  "status": "passed",
+  "source": "development_and_declared_validation_only_not_release_evidence",
+  "selection_policy": "maximize_minimum_sequence_f1_subject_to_every_sequence_passing_precision_and_recall_gates",
+  "development_contract_path": "docs/benchmarks/ball-detector-v7-spatial-development-contract.json",
+  "development_contract_sha256": "0242430b68fd6a9fc2e625c96eb816ab47566d9505b0c81ea630752784764394",
+  "local_development_evidence_sha256": "789e4c8b263394c3ffa32f38d737793f55742788767f7863195123b1b308d583",
+  "checkpoint_sha256": "3b77d865e339c049b972fa6756b2c462bec43fd2a8674e035e1266cb3ad3f7fd",
+  "training_evidence_sha256": "73704ea8d6b6c2468b225918d4fd6b22d54aa6e25959109282bb1b0c2334f8b6",
+  "candidate_policy_count": 3312,
+  "passing_policy_count": 36,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "maximum_center_error_px": 25.0,
+  "candidate_floor": 0.001,
+  "maximum_detections": 50,
+  "minimum_calibration_sample_coverage": 0.9,
+  "minimum_observed_calibration_sample_coverage": 0.9533333333333334,
+  "selected_spatial_filter_policy": {
+    "pitch_margin_m": 0.0,
+    "maximum_homography_age_frames": 4,
+    "missing_calibration_policy": "preserve_candidates"
+  },
+  "selected_temporal_policy": {
+    "selection_mode": "causal_constant_velocity",
+    "activation_threshold": 0.05,
+    "continuation_threshold": 0.001,
+    "continuity_weight": 1.0,
+    "maximum_displacement_px_per_sample": 120.0,
+    "maximum_gap_samples": 2,
+    "nominal_frame_step": 5,
+    "use_velocity": true
+  },
+  "sequence_metrics": [
+    {
+      "sequence": "SNGS-033-professional-replay",
+      "precision": 0.9818181818181818,
+      "recall": 0.72,
+      "f1": 0.8307692307692308
+    },
+    {
+      "sequence": "SNGS-085",
+      "precision": 0.9520123839009288,
+      "recall": 0.8951965065502183,
+      "f1": 0.9227306826706676
+    },
+    {
+      "sequence": "SNGS-086",
+      "precision": 0.944153577661431,
+      "recall": 0.8560126582278481,
+      "f1": 0.8979253112033195
+    },
+    {
+      "sequence": "SNGS-087",
+      "precision": 0.8906882591093117,
+      "recall": 0.8576998050682261,
+      "f1": 0.8738828202581926
+    },
+    {
+      "sequence": "SNGS-088",
+      "precision": 0.9522184300341296,
+      "recall": 0.8328358208955224,
+      "f1": 0.8885350318471337
+    },
+    {
+      "sequence": "SNGS-089",
+      "precision": 0.9379310344827586,
+      "recall": 0.8486739469578783,
+      "f1": 0.8910728910728912
+    },
+    {
+      "sequence": "SNGS-090",
+      "precision": 0.8720238095238095,
+      "recall": 0.827683615819209,
+      "f1": 0.8492753623188406
+    },
+    {
+      "sequence": "SNGS-094",
+      "precision": 0.8655616942909761,
+      "recall": 0.8333333333333334,
+      "f1": 0.849141824751581
+    },
+    {
+      "sequence": "SNGS-095",
+      "precision": 0.926530612244898,
+      "recall": 0.930327868852459,
+      "f1": 0.9284253578732106
+    },
+    {
+      "sequence": "SNGS-096",
+      "precision": 0.9711340206185567,
+      "recall": 0.9515151515151515,
+      "f1": 0.9612244897959185
+    },
+    {
+      "sequence": "SNGS-091",
+      "precision": 0.9494949494949495,
+      "recall": 0.9230769230769231,
+      "f1": 0.9360995850622407
+    }
+  ],
+  "minimum_observed_precision": 0.8655616942909761,
+  "minimum_observed_recall": 0.72,
+  "minimum_observed_f1": 0.8307692307692308,
+  "rejected_unconstrained_leader": {
+    "reason": "precision_below_0.8_on_SNGS-090_and_SNGS-095",
+    "SNGS-090_precision": 0.7875894988066826,
+    "SNGS-095_precision": 0.7872696817420436
+  },
+  "decision": "freeze_selected_policy_before_downloading_sngs092_or_sngs093"
+}

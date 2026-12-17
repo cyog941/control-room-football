@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v3",
+  "registered_at": "2026-07-26T18:27:00Z",
+  "registration_policy": "split_frozen_before_test_download_or_inspection",
+  "purpose": "Improve cross-match ball generalization after the v2 held-out failure without weakening the release gate.",
+  "dataset": {
+    "name": "SoccerNet Game State",
+    "version": "1.3",
+    "frame_stride": 5,
+    "tile_size": 640,
+    "tile_policy": "full_six_tile_grid",
+    "train_sequences": [
+      "SNGS-021",
+      "SNGS-022",
+      "SNGS-023",
+      "SNGS-024",
+      "SNGS-025",
+      "SNGS-026",
+      "SNGS-027",
+      "SNGS-028",
+      "SNGS-040",
+      "SNGS-050",
+      "SNGS-059",
+      "SNGS-078",
+      "SNGS-085",
+      "SNGS-094"
+    ],
+    "validation_sequences": [
+      "SNGS-095"
+    ],
+    "test_sequences": [
+      "SNGS-096"
+    ]
+  },
+  "model": {
+    "architecture": "yolo26n-p2.yaml",
+    "pretrained_weights_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "checkpoint_selection": "validation_mAP50-95",
+    "epochs": 12,
+    "batch_size": 8,
+    "image_size": 640,
+    "optimizer": "AdamW",
+    "device": "mps",
+    "seed": 41
+  },
+  "threshold_selection": {
+    "sequence": "SNGS-095",
+    "policy": "validation_full_frame_f1",
+    "maximum_center_error_px": 25.0
+  },
+  "temporal_candidate_policy": {
+    "selection_mode": "causal_constant_velocity",
+    "candidate_floor": 0.001,
+    "continuation_threshold": 0.03,
+    "maximum_displacement_px_per_sample": 120.0,
+    "nominal_frame_step": 5,
+    "maximum_gap_samples": 0,
+    "continuity_weight": 1.0,
+    "use_velocity": true,
+    "activation_threshold_source": "validation_independent_full_frame_f1",
+    "development_selection_policy": "maximize_minimum_f1_across_development_matches_subject_to_release_gate",
+    "development_results": {
+      "SNGS-085": {
+        "precision": 0.8048780487804879,
+        "recall": 0.7226277372262774,
+        "f1": 0.7615384615384616
+      },
+      "SNGS-094": {
+        "precision": 0.8018867924528302,
+        "recall": 0.7522123893805309,
+        "f1": 0.776255707762557
+      }
+    }
+  },
+  "release_gate": {
+    "sequence": "SNGS-096",
+    "policy": "one_shot_held_out_sequence",
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "maximum_center_error_px": 25.0,
+    "threshold_source": "validation_only",
+    "integration_requires_status": "passed"
+  },
+  "calibration_status": {
+    "training_evidence_sha256": "f2bb55b7d7580c7e5aa7e5c7b069cc54561f98c0042c22814c8294145ea6f744",
+    "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+    "threshold_evidence_sha256": "ac45dffb2fd217461afe3fef8fc14f428acde4e0c884462c97901dc90e4fa53b",
+    "activation_threshold": 0.08136949688196182
+  },
+  "test_result": {
+    "test_evidence_sha256": "e3dbab1bc1f5d86c22388313e7a8237fa1675efb3e7a94dc15476abdcc220e8a",
+    "status": "failed",
+    "reason": "full_frame_precision_below_threshold",
+    "release_decision": "not_integrated"
+  },
+  "test_access_status": "evaluated_once_failed",
+  "data_policy": "SoccerNet assets and derived artifacts remain local under the dataset terms."
+}

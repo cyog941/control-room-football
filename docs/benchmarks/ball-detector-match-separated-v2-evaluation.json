@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "run_id": "yolo26n-p2-match-separated-v2-test",
+  "evaluation_policy": "one_shot_held_out_sequence",
+  "test_sequence": "SNGS-094",
+  "test_evidence_sha256": "2457014103a40a50cad6fd5bdd05478413fec79f1f93efa4e76603c0735757c5",
+  "checkpoint_sha256": "c76e388b83ecbb18f533c990f14cd54030f0bb548e87f1a8c789df3730abf138",
+  "threshold_evidence_sha256": "e6cbd8e1efefd509c944607f10cfa35b39557f85b76233ae8e3ed0ea72498131",
+  "frozen_threshold": 0.12771296501159668,
+  "maximum_center_error_px": 25.0,
+  "minimum_full_frame_precision": 0.8,
+  "minimum_full_frame_recall": 0.7,
+  "full_frame_metrics": {
+    "frame_count": 150,
+    "ground_truth_ball_frames": 113,
+    "true_positives": 75,
+    "false_positives": 23,
+    "false_negatives": 38,
+    "precision": 0.7653061224489796,
+    "recall": 0.6637168141592921,
+    "f1": 0.7109004739336493,
+    "end_to_end_ms_per_frame": 70.98646556007832
+  },
+  "tile_metrics": {
+    "image_count": 900,
+    "instance_count": 218,
+    "precision_at_best_f1": 0.5063609851334779,
+    "recall_at_best_f1": 0.36231434651063366,
+    "map50": 0.376266884695998,
+    "map50_95": 0.12976805000549801,
+    "inference_ms_per_image": 11.038428051106166
+  },
+  "status": "failed",
+  "reasons": [
+    "full_frame_precision_below_threshold",
+    "full_frame_recall_below_threshold"
+  ],
+  "release_decision": "not_integrated",
+  "data_policy": "SoccerNet assets and derived artifacts remain local under the dataset terms."
+}

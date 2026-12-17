@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "run_id": "yolo26n-p2-match-separated-v6-spatial-test",
+  "phase": "test",
+  "experiment_id": "yolo26n-p2-match-separated-v6-spatial-full-rate-policy",
+  "sequence": "SNGS-090",
+  "status": "failed",
+  "reasons": [
+    "full_frame_precision_below_threshold",
+    "full_frame_recall_below_threshold"
+  ],
+  "frame_stride": 1,
+  "candidate_floor": 0.001,
+  "minimum_full_frame_precision": 0.8,
+  "minimum_full_frame_recall": 0.7,
+  "full_frame_metrics": {
+    "frame_count": 750,
+    "ground_truth_ball_frames": 354,
+    "threshold": 0.2,
+    "true_positives": 241,
+    "false_positives": 134,
+    "false_negatives": 113,
+    "precision": 0.6426666666666667,
+    "recall": 0.6807909604519774,
+    "f1": 0.6611796982167353,
+    "end_to_end_ms_per_frame": 74.10407077866451
+  },
+  "temporal_config": {
+    "activation_threshold": 0.2,
+    "continuation_threshold": 0.001,
+    "continuity_weight": 1.0,
+    "maximum_displacement_px_per_sample": 220.0,
+    "maximum_gap_samples": 5,
+    "nominal_frame_step": 5,
+    "use_velocity": true
+  },
+  "spatial_filter_policy": {
+    "pitch_margin_m": 0.0,
+    "maximum_homography_age_frames": 4,
+    "missing_calibration_policy": "preserve_candidates",
+    "minimum_calibration_sample_coverage": 0.9
+  },
+  "calibration_sample_coverage": 1.0,
+  "calibration_projection_count": 150,
+  "contract_sha256": "4a84041f5a4b82a9ed8e992e220e722bfb48afe03bfde76a72a9eb74a79edc3e",
+  "qualification_evidence_sha256": "92c2eb1bf4a1982b90f0d729fe9710354adf3254bef6d770d734285475529bfa",
+  "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+  "homography_sha256": "184c185fbe24fa2f281472c0e35908574acae7edcdc6001fb48c8e52680e1029",
+  "local_evidence_sha256": "dde32e0ec6e5d354aee57126222d4964dedab00e1fb328e7dd2bac811ba946c9",
+  "decision": "not_integrated_retrain_with_broader_match_diversity_before_new_release_cycle"
+}

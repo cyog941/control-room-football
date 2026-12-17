@@ -1,0 +1,37 @@
+{
+  "calibration_errors_m": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "false_negatives": 2,
+  "false_positives": 2,
+  "frames_processed": 250,
+  "predicted_track_ids": [
+    [
+      4,
+      4,
+      9,
+      9
+    ],
+    [
+      2,
+      null,
+      2,
+      2
+    ]
+  ],
+  "processing_seconds": 10.0,
+  "stationary_track_x_m": [
+    [
+      50.0,
+      50.5,
+      49.5
+    ]
+  ],
+  "team_correct": 7,
+  "team_total": 8,
+  "total_frames": 100,
+  "true_positives": 8,
+  "usable_frames": 80
+}

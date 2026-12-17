@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "assets": [
+    {
+      "name": "muvy-soccer-event-08-camera-01",
+      "kind": "footage",
+      "source_url": "https://zenodo.org/records/13883315",
+      "download_url": "https://zenodo.org/records/13883315/files/MUVY_v01.zip",
+      "archive_member": "MUVY_v01/sport_events/soccer/soccer_event_08/cam_01_S08/vid_nSlzNETOri0.mp4",
+      "licence": "CC-BY-4.0",
+      "attribution": "Pessoa, Larissa; Alencar, Elton; Costa, Fernanda; Souza, Guilherme; de Freitas, Rosiane. Exploring multi-camera views from user-generated sports videos. Zenodo, 2024. DOI: 10.5281/zenodo.13883315.",
+      "sha256": "64ee149d9f77966d93f4289841bcba2de74a1bc93ccdef3baf41f28777c996f4",
+      "local_path": "data/raw/video/muvy/soccer_event_08_cam_01.mp4",
+      "use_scope": "public_attributed"
+    }
+  ]
+}

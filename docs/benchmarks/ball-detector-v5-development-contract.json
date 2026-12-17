@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v5-full-rate-policy",
+  "checkpoint_path": "artifacts/ball-training/yolo26n-p2-match-separated-v3/weights/best.pt",
+  "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+  "training_evidence_path": "artifacts/ball-training/yolo26n-p2-match-separated-v3/training-evidence.json",
+  "training_evidence_sha256": "f2bb55b7d7580c7e5aa7e5c7b069cc54561f98c0042c22814c8294145ea6f744",
+  "candidate_floor": 0.001,
+  "tile_size": 640,
+  "maximum_center_error_px": 25.0,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "nominal_frame_step": 5,
+  "continuity_weight": 1.0,
+  "use_velocity": true,
+  "sources": [
+    {
+      "sequence": "SNGS-033-professional-replay",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-033/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-033/img1",
+      "first_source_frame": 601,
+      "frame_count": 150,
+      "frame_stride": 1
+    },
+    {
+      "sequence": "SNGS-085",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-085/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-085/img1",
+      "first_source_frame": 1,
+      "frame_count": 750,
+      "frame_stride": 1
+    },
+    {
+      "sequence": "SNGS-094",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-094/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-094/img1",
+      "first_source_frame": 1,
+      "frame_count": 750,
+      "frame_stride": 1
+    },
+    {
+      "sequence": "SNGS-095",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-095/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-095/img1",
+      "first_source_frame": 1,
+      "frame_count": 750,
+      "frame_stride": 1
+    },
+    {
+      "sequence": "SNGS-096",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-096/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-096/img1",
+      "first_source_frame": 1,
+      "frame_count": 750,
+      "frame_stride": 1
+    },
+    {
+      "sequence": "SNGS-086",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-086/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-086/img1",
+      "first_source_frame": 1,
+      "frame_count": 750,
+      "frame_stride": 1
+    },
+    {
+      "sequence": "SNGS-087",
+      "labels_path": "data/raw/soccernet/gamestate-2024/SNGS-087/Labels-GameState.json",
+      "frames_root": "data/raw/soccernet/gamestate-2024/SNGS-087/img1",
+      "first_source_frame": 1,
+      "frame_count": 750,
+      "frame_stride": 1
+    }
+  ],
+  "grid": {
+    "activation_thresholds": [
+      0.1,
+      0.15,
+      0.2,
+      0.25
+    ],
+    "continuation_thresholds": [
+      0.001,
+      0.005,
+      0.01,
+      0.02,
+      0.04,
+      0.08
+    ],
+    "maximum_displacements_px_per_sample": [
+      60,
+      80,
+      120,
+      160,
+      220
+    ],
+    "maximum_gap_samples": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+}

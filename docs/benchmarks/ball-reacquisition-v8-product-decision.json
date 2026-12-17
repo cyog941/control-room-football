@@ -1,0 +1,52 @@
+{
+  "candidate_policy": "ball-reacquisition-v8-available-gates-policy",
+  "candidate_test_run_id": "ball-reacquisition-v8-sngs084-one-shot-test",
+  "candidate_test_status": "passed",
+  "decision": {
+    "ball_p95_center_error_delta_px": 73.96981034479536,
+    "ball_precision_delta": -0.1428571428571429,
+    "ball_recall_delta": -0.09999999999999998,
+    "possession_team_agreement_delta": 0.005291005291005235,
+    "reasons": [
+      "ball_precision_regressed",
+      "ball_recall_regressed",
+      "ball_p95_center_error_regressed"
+    ],
+    "reference_state_recall_delta": 0.033333333333333326,
+    "status": "validated_not_promoted"
+  },
+  "default_policy": "yolo26n-p2-match-separated-v7-spatial-full-rate-policy",
+  "inputs": {
+    "baseline_ball": {
+      "path": "docs/benchmarks/ball-model-spatial-window-v7.json",
+      "sha256": "a2742c169b63a4e96892bbb77f6ba729d442550733c968faf7ce03efa252eed7"
+    },
+    "baseline_release_evidence": {
+      "path": "docs/benchmarks/ball-detector-v7-product-release.json",
+      "sha256": "a11a1e6f0d7dfbcff081dd799ce408c13dacb2eb3b0fc638fa765b21388331db"
+    },
+    "baseline_spatial": {
+      "path": "docs/benchmarks/spatial-model-v7-evaluation.json",
+      "sha256": "cb97bafc59d10d77ebaeed1c0443703386a3c9d8204d49e407130311152aa29d"
+    },
+    "candidate_ball": {
+      "path": "docs/benchmarks/ball-model-spatial-window-v8.json",
+      "sha256": "b3cd4ab50c90f6542c35b2cc2173fca652a105cc613900de01dc7d6e0f6ed49b"
+    },
+    "candidate_spatial": {
+      "path": "docs/benchmarks/spatial-model-v8-evaluation.json",
+      "sha256": "c6769e031a9b4292adb6e18bf2a1c663aaa55f951ff66a22d72e7b58c7f926e3"
+    },
+    "release_candidate_evidence": {
+      "path": "artifacts/ball-training/yolo26n-p2-match-separated-v8/product-release-evidence.json",
+      "sha256": "ddb36ab960f1cd3b197ed0631c7f2102ce58c507164ae73791f010c0db5a1f52"
+    },
+    "sealed_test_evidence": {
+      "path": "docs/benchmarks/ball-reacquisition-v8-evaluation.json",
+      "sha256": "0ab2e317528e12f553b8876a45d9e5ec6710f44e31b3606323bdd65c282ef577"
+    }
+  },
+  "integration": "Keep the existing Coach View v7 artifacts when any product non-regression reason is present.",
+  "schema_version": "1.0",
+  "status": "validated_not_promoted"
+}

@@ -1,0 +1,23 @@
+# Copy this file to .github/workflows/container.yml using a GitHub credential
+# with workflow permission to activate the private-repository container gate.
+name: Container
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build and run the Control Room image
+        run: scripts/verify_container.sh control-room:${{ github.sha }}

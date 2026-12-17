@@ -1,0 +1,71 @@
+{
+  "calibration_generation": {
+    "calibration_checkout_commit": "8c87391d6f4ea40c5e4d65e61529916c7a49ce62",
+    "frame_stride": 5,
+    "keypoint_weights_sha256": "7ea78fa76aaf94976a8eca428d6e3c59697a93430cba1a4603e20284b61f5113",
+    "line_weights_sha256": "d72f4ed71734a2e3df9fa084f666e9b8adaef21bf69bac8952d6d3f970ff7455",
+    "sample_count": 150,
+    "source_video_sha256": "a2c47a9d5b3a560aee60be7afac0d586b6af357f60964fcfd423145c996e36bf",
+    "start_frame": 0
+  },
+  "calibration_projection_count": 149,
+  "calibration_sample_coverage": 0.9933333333333333,
+  "candidate_floor": 0.001,
+  "checkpoint_path": "artifacts/ball-training/yolo26n-p2-match-separated-v7/weights/best.pt",
+  "checkpoint_sha256": "3b77d865e339c049b972fa6756b2c462bec43fd2a8674e035e1266cb3ad3f7fd",
+  "contract_path": "docs/benchmarks/ball-reacquisition-v8-available-gates-policy-contract.json",
+  "contract_sha256": "2bea562983382fa2ef9144d69d0fd3ce1b4cd027cd083efe19efcfdfa5ad206d",
+  "created_at": "2026-07-27T10:13:09.071934Z",
+  "dependency_versions": {
+    "opencv-python-headless": "4.13.0.92",
+    "supervision": "0.27.0.post2",
+    "torch": "2.13.0",
+    "ultralytics": "8.4.104"
+  },
+  "experiment_id": "ball-reacquisition-v8-available-gates-policy",
+  "frame_stride": 1,
+  "full_frame_metrics": {
+    "end_to_end_ms_per_frame": 71.61596227732177,
+    "f1": 0.9418960244648318,
+    "false_negatives": 58,
+    "false_positives": 18,
+    "frame_count": 750,
+    "ground_truth_ball_frames": 674,
+    "precision": 0.9716088328075709,
+    "recall": 0.913946587537092,
+    "threshold": 0.05,
+    "true_positives": 616
+  },
+  "hardware": "Darwin 27.0.0, arm64",
+  "homography_path": "artifacts/ball-training/yolo26n-p2-match-separated-v8/qualification/SNGS-079-homographies.json",
+  "homography_sha256": "c8212c6d85da88f867201e7cc42a21443284cbec974223ba8f675218000e47af",
+  "maximum_center_error_px": 25.0,
+  "minimum_full_frame_precision": 0.8,
+  "minimum_full_frame_recall": 0.7,
+  "phase": "validation",
+  "policy_mode": "pitch_aware_causal_constant_velocity_with_confident_reacquisition",
+  "reasons": [],
+  "run_id": "ball-reacquisition-v8-sngs079-qualification",
+  "schema_version": "1.0",
+  "sequence": "SNGS-079",
+  "source_video_sha256": "a2c47a9d5b3a560aee60be7afac0d586b6af357f60964fcfd423145c996e36bf",
+  "spatial_filter_policy": {
+    "maximum_homography_age_frames": 4,
+    "minimum_calibration_sample_coverage": 0.9,
+    "missing_calibration_policy": "preserve_candidates",
+    "pitch_margin_m": 0.0
+  },
+  "status": "passed",
+  "temporal_config": {
+    "activation_threshold": 0.05,
+    "continuation_threshold": 0.001,
+    "continuity_weight": 1.0,
+    "maximum_displacement_px_per_sample": 120.0,
+    "maximum_gap_samples": 2,
+    "nominal_frame_step": 5,
+    "reacquisition_threshold": 0.075,
+    "use_velocity": true
+  },
+  "training_evidence_sha256": "73704ea8d6b6c2468b225918d4fd6b22d54aa6e25959109282bb1b0c2334f8b6",
+  "training_run_id": "yolo26n-p2-match-separated-v7"
+}

@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Control Room coach-first football intelligence replay"
+    />
+    <title>Control Room · Coach View</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="loading">
+    <a class="skip-link" href="#main-content">Skip to match decision</a>
+
+    <header class="topbar">
+      <div class="identity" aria-label="Control Room">
+        <span class="identity-mark" aria-hidden="true">CR</span>
+        <span class="identity-name">Control Room</span>
+        <span class="mode-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Historical replay
+        </span>
+      </div>
+
+      <div class="match-controls" aria-label="Replay context">
+        <label class="control-field" for="run-select">
+          <span>Replay</span>
+          <select id="run-select" aria-label="Replay"></select>
+        </label>
+        <label class="control-field" for="team-select">
+          <span>Our team</span>
+          <select id="team-select" aria-label="Our team">
+            <option value="0">Team 1 · blue marker</option>
+            <option value="1">Team 2 · red marker</option>
+          </select>
+        </label>
+        <label class="control-field" for="direction-select">
+          <span>We attack</span>
+          <select id="direction-select" aria-label="Our attacking direction">
+            <option value="-1" selected>Left goal ←</option>
+            <option value="1">Right goal →</option>
+          </select>
+        </label>
+        <div class="match-clock">
+          <span>Match time</span>
+          <output id="timecode">00:00.00</output>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="decision" aria-labelledby="decision-headline" aria-live="polite">
+        <p class="section-label">What matters now</p>
+        <div class="decision-heading">
+          <span id="coach-state" class="decision-state withheld">Awaiting evidence</span>
+          <h1 id="decision-headline">Loading the current match situation</h1>
+        </div>
+        <p id="decision-explanation" class="decision-explanation">
+          Control Room is aligning source video with the available tactical evidence.
+        </p>
+
+        <div class="decision-details">
+          <section id="review-block" class="decision-detail" aria-labelledby="review-label">
+            <p id="review-label" class="detail-label">Suggested review</p>
+            <p id="suggested-review">No tactical review published</p>
+          </section>
+          <section id="tradeoff-block" class="decision-detail" aria-labelledby="tradeoff-label">
+            <p id="tradeoff-label" class="detail-label">Structural trade-off</p>
+            <p id="tradeoff">No structural trade-off published</p>
+          </section>
+          <section class="decision-detail spatial-detail" aria-labelledby="spatial-label">
+            <p id="spatial-label" class="detail-label">Sustainable state</p>
+            <p id="spatial-state" class="spatial-state withheld">Withheld</p>
+            <p id="spatial-trend-detail" class="spatial-trend-detail">
+              Waiting for ball-linked spatial evidence
+            </p>
+          </section>
+          <section class="decision-detail evidence-detail" aria-labelledby="evidence-label">
+            <p id="evidence-label" class="detail-label">Evidence strength</p>
+            <p id="evidence-strength" class="evidence-strength insufficient">
+              Insufficient evidence
+            </p>
+          </section>
+        </div>
+      </section>
+
+      <section class="evidence-workspace" aria-label="Synchronized match evidence">
+        <article class="source-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-label">Source evidence</p>
+              <h2>Match camera</h2>
+            </div>
+            <span id="source-status" class="panel-status">Loading replay</span>
+          </div>
+          <fieldset class="video-modes" disabled>
+            <legend>Video layer</legend>
+            <label>
+              <input type="radio" name="video-mode" value="clean" />
+              <span>Clean</span>
+            </label>
+            <label>
+              <input type="radio" name="video-mode" value="tracking" checked />
+              <span>Tracking</span>
+            </label>
+            <label>
+              <input type="radio" name="video-mode" value="tactical" />
+              <span>Tactical</span>
+            </label>
+          </fieldset>
+          <div class="video-shell">
+            <video id="source-video" controls preload="metadata">
+              Your browser does not support HTML video.
+            </video>
+            <canvas id="video-overlay" aria-hidden="true"></canvas>
+            <div id="quality-banner" class="quality-banner" role="status">
+              Aligning evidence
+            </div>
+          </div>
+          <p id="overlay-disclosure" class="overlay-disclosure" role="status">
+            Aligning measured detections with the source video.
+          </p>
+        </article>
+
+        <article class="pitch-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="section-label">Visible tactical state</p>
+              <h2>Tactical pitch</h2>
+            </div>
+            <span id="frame-index" class="panel-status">Frame pending</span>
+          </div>
+          <div class="pitch-shell">
+            <canvas
+              id="pitch"
+              width="1050"
+              height="680"
+              aria-label="Top-down pitch showing visible calibrated players"
+            ></canvas>
+            <div id="pitch-message" class="pitch-message" role="status">
+              Loading tactical view
+            </div>
+          </div>
+          <p class="pitch-disclosure">
+            Visible players only. Estimated ball positions are dashed; off-camera positions
+            are never inferred.
+          </p>
+        </article>
+      </section>
+
+      <section
+        id="opponent-intelligence"
+        class="opponent-intelligence"
+        aria-labelledby="frontier-heading"
+        hidden
+      >
+        <div class="frontier-intro">
+          <div>
+            <p class="section-label">Pre-match reference</p>
+            <h2 id="frontier-heading">Sustainable route frontier</h2>
+          </div>
+          <span class="provisional-badge">Provisional heuristic</span>
+        </div>
+
+        <div class="frontier-layout">
+          <section class="frontier-decision" aria-labelledby="priority-route-label">
+            <p id="priority-route-label" class="detail-label">Best observed trade-off</p>
+            <p id="priority-route" class="priority-route">Awaiting opponent evidence</p>
+            <p id="frontier-explanation" class="frontier-explanation">
+              The strongest route on the current attacking-potential and
+              defensive-exposure frontier.
+            </p>
+            <label class="risk-control" for="frontier-risk">
+              <span>Defensive risk ceiling</span>
+              <select id="frontier-risk">
+                <option value="0.10">10% · conservative</option>
+                <option value="0.15">15% · controlled</option>
+                <option value="0.20" selected>20% · assertive</option>
+              </select>
+            </label>
+            <dl class="frontier-metrics">
+              <div>
+                <dt>Estimated xG potential</dt>
+                <dd id="frontier-potential">Withheld</dd>
+                <span>per possession</span>
+              </div>
+              <div>
+                <dt>Defensive exposure</dt>
+                <dd id="frontier-exposure">Withheld</dd>
+                <span>estimated probability</span>
+              </div>
+            </dl>
+            <p id="frontier-observed" class="frontier-observed">
+              No observed evidence loaded.
+            </p>
+            <section
+              id="match-plan-hypothesis"
+              class="match-plan-hypothesis"
+              aria-labelledby="hypothesis-label"
+              aria-live="polite"
+              hidden
+            >
+              <div class="hypothesis-heading">
+                <p id="hypothesis-label" class="detail-label">
+                  Draft match-plan hypothesis
+                </p>
+                <span id="hypothesis-status">Analyst review required</span>
+              </div>
+              <label class="hypothesis-control" for="hypothesis-select">
+                <span>Plan to monitor</span>
+                <select id="hypothesis-select"></select>
+              </label>
+              <p id="hypothesis-statement" class="hypothesis-statement"></p>
+              <p id="hypothesis-evidence" class="hypothesis-evidence"></p>
+              <div class="hypothesis-falsifier">
+                <p class="detail-label">What would weaken it</p>
+                <p id="hypothesis-falsifier"></p>
+              </div>
+            </section>
+          </section>
+
+          <section class="frontier-plot-region" aria-labelledby="frontier-plot-label">
+            <div class="plot-heading">
+              <p id="frontier-plot-label" class="detail-label">Route comparison</p>
+              <p id="frontier-opponent">Opponent sample</p>
+            </div>
+            <svg
+              id="frontier-chart"
+              class="frontier-chart"
+              viewBox="0 0 500 300"
+              role="img"
+              aria-labelledby="frontier-chart-title frontier-chart-description"
+            >
+              <title id="frontier-chart-title">
+                Attacking potential versus defensive exposure by route
+              </title>
+              <desc id="frontier-chart-description">
+                Routes further up create more estimated attacking potential.
+                Routes further right carry more estimated defensive exposure.
+              </desc>
+            </svg>
+            <div class="axis-captions" aria-hidden="true">
+              <span>Attacking potential ↑</span>
+              <span>Defensive exposure →</span>
+            </div>
+            <ol id="frontier-route-list" class="frontier-route-list"></ol>
+          </section>
+        </div>
+
+        <p id="frontier-limitation" class="frontier-limitation">
+          Decision support only. This is a transparent, one-match descriptive
+          heuristic, not a calibrated xG model or causal tactical recommendation.
+        </p>
+      </section>
+
+      <section
+        id="live-replay"
+        class="live-replay"
+        aria-labelledby="live-replay-heading"
+        hidden
+      >
+        <div class="live-replay-intro">
+          <div>
+            <p class="section-label">Pseudo-live decision support</p>
+            <h2 id="live-replay-heading">Historical match monitor</h2>
+          </div>
+          <span id="live-connection" class="replay-badge">
+            Historical event replay
+          </span>
+        </div>
+
+        <div class="live-replay-layout">
+          <section class="live-plan" aria-labelledby="live-plan-label">
+            <div class="live-plan-heading">
+              <p id="live-plan-label" class="detail-label">Match-plan status</p>
+              <span id="live-clock">00:00</span>
+            </div>
+            <p id="live-status" class="live-status pending">
+              Preparing live evidence
+            </p>
+            <p id="live-statement" class="live-statement"></p>
+            <p id="live-progress" class="live-progress"></p>
+            <div class="live-review">
+              <p class="detail-label">Staff review</p>
+              <p id="live-review"></p>
+            </div>
+          </section>
+
+          <section class="live-state" aria-labelledby="live-state-label">
+            <div class="live-state-heading">
+              <p id="live-state-label" class="detail-label">Measured match state</p>
+              <span id="live-possession">Awaiting first event</span>
+            </div>
+            <div
+              id="live-windows"
+              class="live-windows"
+              aria-label="Rolling threat comparison"
+            ></div>
+          </section>
+        </div>
+
+        <section
+          id="live-alert-queue"
+          class="live-alert-queue"
+          aria-labelledby="live-alert-heading"
+          aria-live="polite"
+        >
+          <div class="alert-queue-heading">
+            <div>
+              <p class="detail-label">Staff review queue</p>
+              <h3 id="live-alert-heading">Evidence-backed alerts</h3>
+            </div>
+            <span id="live-alert-count">No active reviews</span>
+          </div>
+          <p id="live-alert-empty" class="live-alert-empty">
+            No measured change currently requires staff review.
+          </p>
+          <div id="live-alert-list" class="live-alert-list"></div>
+        </section>
+
+        <details
+          id="halftime-brief"
+          class="halftime-brief"
+          aria-labelledby="halftime-brief-heading"
+        >
+          <summary>
+            <span>
+              <span class="detail-label">Staff brief</span>
+              <strong id="halftime-brief-heading">Halftime brief</strong>
+            </span>
+            <span id="halftime-summary">No approved evidence</span>
+          </summary>
+          <div class="halftime-brief-body">
+            <p id="halftime-disclosure" class="halftime-disclosure">
+              Analyst-approved evidence only
+            </p>
+            <p id="halftime-empty" class="halftime-empty">
+              Confirm or pin an alert to include it in the halftime brief.
+            </p>
+            <div id="halftime-sections" class="halftime-sections"></div>
+            <p id="halftime-limitation" class="halftime-limitation"></p>
+          </div>
+        </details>
+
+        <div class="replay-controls" aria-label="Historical event replay controls">
+          <div class="replay-actions">
+            <button id="live-play" type="button">Play</button>
+            <button id="live-pause" type="button" disabled>Pause</button>
+            <button id="live-step" type="button">Next event</button>
+          </div>
+          <label for="live-timeline">
+            <span>Match timeline</span>
+            <input id="live-timeline" type="range" min="0" max="0" value="0" />
+          </label>
+          <span id="live-sequence">Event 1 of 1</span>
+        </div>
+
+        <p class="live-disclosure" aria-live="polite">
+          <strong id="alignment-status">Separate evidence sources</strong>
+          <span id="alignment-detail">
+            No validated time alignment exists for these evidence sources.
+            Neither source is a live match feed.
+          </span>
+        </p>
+      </section>
+
+      <details class="analyst-evidence">
+        <summary>
+          <span>
+            <span class="section-label">For analysts</span>
+            <strong>Analyst evidence</strong>
+          </span>
+          <span class="summary-action">Show details</span>
+        </summary>
+
+        <div class="analyst-content">
+          <section class="quality-section" aria-labelledby="quality-heading">
+            <p class="section-label">Evidence publication</p>
+            <div class="quality-heading">
+              <h2 id="quality-heading">No frame loaded</h2>
+              <span id="gate-reasons">Waiting for replay</span>
+              <span id="calibration-provenance">Camera map unavailable</span>
+            </div>
+            <div class="quality-grid" aria-label="Frame quality">
+              <label>
+                <span>Player detection</span>
+                <progress id="perception" max="1" value="0"></progress>
+              </label>
+              <label>
+                <span>Pitch alignment</span>
+                <progress id="calibration" max="1" value="0"></progress>
+              </label>
+              <label>
+                <span>Visible coverage</span>
+                <progress id="visibility" max="1" value="0"></progress>
+              </label>
+            </div>
+          </section>
+
+          <section class="analyst-readout" aria-label="Current measurements">
+            <div>
+              <p class="section-label">Visible objects</p>
+              <p id="object-counts" class="readout-value">Pending</p>
+              <p class="readout-support">players · officials · ball</p>
+            </div>
+            <div>
+              <p class="section-label">Visible-area control</p>
+              <p id="control-value" class="readout-value">Withheld</p>
+              <p id="control-label" class="readout-support">
+                Requires both visible teams
+              </p>
+            </div>
+            <div>
+              <p class="section-label">Replay runtime</p>
+              <p id="runtime" class="readout-value">Pending</p>
+              <p id="run-status" class="readout-support">No run selected</p>
+            </div>
+          </section>
+        </div>
+
+        <section
+          id="model-evidence"
+          class="model-evidence"
+          aria-labelledby="model-evidence-heading"
+          hidden
+        >
+          <div class="model-evidence-heading">
+            <div>
+              <p class="section-label">Probability model</p>
+              <h2 id="model-evidence-heading">Held-out model evidence</h2>
+            </div>
+            <div class="model-selection">
+              <strong id="model-selected">Evaluation unavailable</strong>
+              <span id="model-selection-basis"></span>
+            </div>
+          </div>
+          <p id="model-coverage" class="model-coverage"></p>
+          <div class="model-table-wrap">
+            <table class="model-table">
+              <thead>
+                <tr>
+                  <th scope="col">Metric</th>
+                  <th scope="col">Logistic</th>
+                  <th scope="col">Heuristic</th>
+                  <th scope="col">Interpretation</th>
+                </tr>
+              </thead>
+              <tbody id="model-metrics"></tbody>
+            </table>
+          </div>
+          <details class="reliability-details">
+            <summary>Show reliability bins</summary>
+            <p>
+              Predicted probability compared with the observed dangerous-state
+              rate on the untouched test matches.
+            </p>
+            <table class="reliability-table">
+              <thead>
+                <tr>
+                  <th scope="col">Predicted</th>
+                  <th scope="col">Observed</th>
+                  <th scope="col">Sample</th>
+                </tr>
+              </thead>
+              <tbody id="reliability-bins"></tbody>
+            </table>
+          </details>
+          <p class="model-limitation">
+            Possession-end event-data probabilities only. They support analyst
+            review and never generate a tactical recommendation by themselves.
+          </p>
+        </section>
+
+        <details class="provenance">
+          <summary>Run provenance and limitations</summary>
+          <pre id="provenance-json"></pre>
+        </details>
+      </details>
+    </main>
+
+    <script type="module" src="/app.js?v=15"></script>
+  </body>
+</html>

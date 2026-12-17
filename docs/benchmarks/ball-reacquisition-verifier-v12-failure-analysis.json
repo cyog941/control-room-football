@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "ball-reacquisition-verifier-v12",
+  "status": "failed_development_not_qualified",
+  "cross_validation_path": "docs/benchmarks/ball-reacquisition-verifier-v12-cross-validation.json",
+  "cross_validation_sha256": "11262d63ec0d3d4998e372d21f85e43a67fb6fc681d94886da2894b8574d4a81",
+  "fixed_policy_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v12-fixed-policy-development.json",
+  "fixed_policy_evidence_sha256": "307ee90f3fd856d94b7484977a0035d0b4410d29b7fb121c3c61a2f89ebabcf3",
+  "qualification_sequence": "SNGS-081",
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083",
+  "test_access_status": "not_downloaded_not_inspected",
+  "observed_gate": {
+    "pooled_precision": 0.9375,
+    "pooled_recall": 0.75,
+    "minimum_every_fold_precision": 0.8974358974358975,
+    "minimum_every_fold_recall": 0.660377358490566,
+    "failed_fold_index": 1,
+    "failed_reason": "fold_2_precision_below_gate"
+  },
+  "failed_fold_false_accepts": [
+    {
+      "sequence": "SNGS-086",
+      "source_frame_index": 181,
+      "probability": 0.1463671624660492,
+      "visual_audit_category": "player_or_goalkeeper_body_detail"
+    },
+    {
+      "sequence": "SNGS-087",
+      "source_frame_index": 585,
+      "probability": 0.26076266169548035,
+      "visual_audit_category": "goalkeeper_body_detail"
+    },
+    {
+      "sequence": "SNGS-087",
+      "source_frame_index": 723,
+      "probability": 0.6569865345954895,
+      "visual_audit_category": "small field_or_player_detail"
+    },
+    {
+      "sequence": "SNGS-084",
+      "source_frame_index": 614,
+      "probability": 0.5909962058067322,
+      "visual_audit_category": "player_body_detail"
+    }
+  ],
+  "diagnosis": "The 96-pixel from-scratch encoder sees local texture but lacks enough semantic and wider-context representation to consistently distinguish ball proposals from player and field details across matches.",
+  "next_experiment_requirements": [
+    "Keep the v12 labels, match folds, temporal truth policy, decision threshold, normalized size rule, and release gates unchanged.",
+    "Use a hash-bound compact pretrained visual encoder to improve semantic transfer from limited football crops.",
+    "Encode both the existing close crop and a frozen wider crop with shared weights.",
+    "Fine-tune all visual layers at a lower frozen learning rate.",
+    "Do not access SNGS-081 or SNGS-083 unless the new every-fold development gate passes."
+  ],
+  "prohibited_actions": [
+    "Do not round fold-2 precision up to the gate.",
+    "Do not select a new threshold or size floor from v12 outputs.",
+    "Do not treat pooled success as a substitute for every-fold success."
+  ]
+}

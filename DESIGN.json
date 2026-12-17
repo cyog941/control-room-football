@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-24T00:00:00Z",
+  "title": "Design System: Control Room",
+  "extensions": {
+    "colorMeta": {
+      "technical-ink": {
+        "role": "neutral",
+        "displayName": "Technical Ink",
+        "canonical": "oklch(15% 0.006 150)",
+        "tonalRamp": ["#0B0D0C", "#121513", "#181C19", "#303631", "#58605B", "#7F8982", "#ADB5AF", "#F3F5F3"]
+      },
+      "tactical-surface": {
+        "role": "neutral",
+        "displayName": "Tactical Surface",
+        "canonical": "oklch(19% 0.008 150)",
+        "tonalRamp": ["#0B0D0C", "#121513", "#181C19", "#252B27", "#3D463F", "#687269", "#ADB5AF", "#EFF2EF"]
+      },
+      "raised-surface": {
+        "role": "neutral",
+        "displayName": "Raised Surface",
+        "canonical": "oklch(22% 0.009 150)",
+        "tonalRamp": ["#0D100E", "#141815", "#181C19", "#2B312D", "#4B554E", "#768078", "#BEC5BF", "#F3F5F3"]
+      },
+      "structural-line": {
+        "role": "neutral",
+        "displayName": "Structural Line",
+        "canonical": "oklch(31% 0.01 150)",
+        "tonalRamp": ["#111412", "#1D211E", "#303631", "#485149", "#667168", "#8E9890", "#C2C9C3", "#F0F3F0"]
+      },
+      "floodlight-text": {
+        "role": "neutral",
+        "displayName": "Floodlight Text",
+        "canonical": "oklch(97% 0.006 150)",
+        "tonalRamp": ["#1A1E1B", "#343B36", "#566059", "#7B867E", "#A3ACA5", "#C6CDC7", "#E1E6E2", "#F3F5F3"]
+      },
+      "touchline-muted": {
+        "role": "neutral",
+        "displayName": "Touchline Muted",
+        "canonical": "oklch(74% 0.012 150)",
+        "tonalRamp": ["#171B18", "#2D342F", "#4A544C", "#68736A", "#89938B", "#ADB5AF", "#D0D6D1", "#F1F4F1"]
+      },
+      "pitch-green": {
+        "role": "secondary",
+        "displayName": "Pitch Green",
+        "canonical": "oklch(33% 0.066 150)",
+        "tonalRamp": ["#09170E", "#102A19", "#173B24", "#225333", "#347149", "#5E956F", "#A8CBB1", "#E5F1E8"]
+      },
+      "evidence-blue": {
+        "role": "secondary",
+        "displayName": "Evidence Blue",
+        "canonical": "oklch(71% 0.16 248)",
+        "tonalRamp": ["#081829", "#0E2A49", "#164476", "#2466A7", "#42A5FF", "#79C0FF", "#B6DCFF", "#E9F5FF"]
+      },
+      "decision-red": {
+        "role": "primary",
+        "displayName": "Decision Red",
+        "canonical": "oklch(70% 0.2 25)",
+        "tonalRamp": ["#2A0B0A", "#4B1513", "#762522", "#AD3B37", "#FF5C58", "#FF8B87", "#FFC0BD", "#FFF0EF"]
+      },
+      "review-amber": {
+        "role": "tertiary",
+        "displayName": "Review Amber",
+        "canonical": "oklch(84% 0.15 85)",
+        "tonalRamp": ["#261B05", "#493408", "#76550B", "#A97B13", "#FFC857", "#FFD985", "#FFEBB8", "#FFF8E8"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Decision Display",
+        "purpose": "The current coaching decision only."
+      },
+      "headline": {
+        "displayName": "Evidence Headline",
+        "purpose": "Major evidence regions and suggested review."
+      },
+      "body": {
+        "displayName": "Operational Body",
+        "purpose": "Explanations, trade-offs, and recovery messages."
+      },
+      "label": {
+        "displayName": "Matchday Label",
+        "purpose": "States, metadata, and compact controls."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-change",
+        "value": "180ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Immediate feedback for hover, focus, selection, and disclosure."
+      }
+    ],
+    "breakpoints": [
+      {"name": "mobile", "value": "320px"},
+      {"name": "tablet", "value": "768px"},
+      {"name": "laptop", "value": "1024px"},
+      {"name": "wide", "value": "1440px"}
+    ]
+  },
+  "components": [
+    {
+      "name": "Replay Select",
+      "kind": "input",
+      "refersTo": "replay-select",
+      "description": "A familiar native selector with quiet matchday styling.",
+      "html": "<label class=\"ds-field\"><span>Replay</span><select><option>Validation run</option></select></label>",
+      "css": ".ds-field { display: grid; gap: 8px; color: #ADB5AF; font: 700 12px/1.25 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; } .ds-field select { min-height: 44px; padding: 10px 36px 10px 12px; border: 1px solid #4A534D; border-radius: 4px; background: #181C19; color: #F3F5F3; font: 500 14px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; text-transform: none; } .ds-field select:hover { background: #202521; } .ds-field select:focus-visible { outline: 3px solid #42A5FF; outline-offset: 3px; }"
+    },
+    {
+      "name": "Status Badge",
+      "kind": "chip",
+      "refersTo": "status-badge",
+      "description": "A text-first state marker with no decorative fill.",
+      "html": "<span class=\"ds-status\">Historical replay</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; min-height: 32px; padding: 7px 9px; border: 1px solid #4F5D53; border-radius: 0; background: #0B0D0C; color: #DCE4DE; font: 700 11px/1.25 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Evidence Surface",
+      "kind": "card",
+      "refersTo": "evidence-surface",
+      "description": "A flat structural region for source footage or tactical evidence.",
+      "html": "<section class=\"ds-evidence\"><p>Source evidence</p><strong>Match camera</strong></section>",
+      "css": ".ds-evidence { display: grid; gap: 8px; padding: 24px; border: 1px solid #303631; border-radius: 0; background: #121513; color: #F3F5F3; } .ds-evidence p { margin: 0; color: #ADB5AF; font: 700 11px/1.25 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; } .ds-evidence strong { font: 650 24px/1.2 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: -.02em; }"
+    },
+    {
+      "name": "Decision Story",
+      "kind": "custom",
+      "description": "The dominant coach-facing threat, review, and trade-off narrative.",
+      "html": "<section class=\"ds-decision\"><span>Threat</span><h2>Opponent can reach the visible central space first</h2><p>Review team compactness before increasing pressure.</p><small>Limited evidence</small></section>",
+      "css": ".ds-decision { max-width: 760px; padding: 48px 0; color: #F3F5F3; } .ds-decision span { color: #FF8B87; font: 700 12px/1.25 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; } .ds-decision h2 { max-width: 20ch; margin: 12px 0 20px; font: 650 40px/1.05 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: -.035em; text-wrap: balance; } .ds-decision p { max-width: 58ch; margin: 0 0 24px; color: #D5DBD6; font: 500 18px/1.55 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; } .ds-decision small { display: inline-flex; padding: 7px 9px; border: 1px solid #8A6B25; color: #FFEBB8; font: 700 11px/1.25 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Video Evidence Modes",
+      "kind": "input",
+      "description": "A single-select control for untouched footage, measured detections, and calibrated tactical evidence.",
+      "html": "<fieldset class=\"ds-video-modes\"><legend>Video layer</legend><label><input type=\"radio\" name=\"layer\">Clean</label><label><input type=\"radio\" name=\"layer\" checked>Tracking</label><label><input type=\"radio\" name=\"layer\">Tactical</label></fieldset>",
+      "css": ".ds-video-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; padding: 0; border: 1px solid #303631; border-radius: 4px; background: #303631; } .ds-video-modes label { min-height: 44px; display: grid; place-items: center; background: #121513; color: #ADB5AF; font: 700 12px/1.25 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; } .ds-video-modes label:has(input:checked) { background: #DCE4DE; color: #0B0D0C; }"
+    },
+    {
+      "name": "Analyst Drawer",
+      "kind": "custom",
+      "description": "A native progressive disclosure for technical evidence.",
+      "html": "<details class=\"ds-drawer\"><summary>Analyst evidence</summary><p>Quality, provenance, and visible-area measurements.</p></details>",
+      "css": ".ds-drawer { border-top: 1px solid #303631; color: #ADB5AF; font: 500 14px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; } .ds-drawer summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: #F3F5F3; font-weight: 650; } .ds-drawer summary:hover { color: #EFF2EF; } .ds-drawer summary:focus-visible { outline: 3px solid #42A5FF; outline-offset: 3px; } .ds-drawer p { max-width: 65ch; margin: 0 0 24px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Technical Area",
+    "overview": "Control Room feels like a trusted decision surface beside an elite football technical area: composed under pressure, easy to scan, and visibly grounded in evidence. The interface remains quiet so video, the current decision, and its trade-off command attention.",
+    "keyCharacteristics": [
+      "One obvious decision on every screen.",
+      "Source footage and pitch evidence carry the visual weight.",
+      "Flat structural layers with exact alignment.",
+      "Restrained colour used only for team identity, evidence, and state.",
+      "Familiar controls that disappear into the coaching task."
+    ],
+    "rules": [
+      {
+        "name": "The State Has a Job Rule",
+        "body": "Saturated colour is forbidden unless it communicates team identity, evidence status, or tactical state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Five-Second Rule",
+        "body": "The decision headline must remain readable before any supporting measurement is inspected.",
+        "section": "typography"
+      },
+      {
+        "name": "The Technical Surface Rule",
+        "body": "If a shadow is clearly visible, remove it. Matchday software should feel fixed in place.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do make the current decision the strongest element in size, weight, contrast, position, and surrounding space.",
+      "Do keep source video larger than derived tactical imagery.",
+      "Do pair every attacking opportunity with its defensive trade-off."
+    ],
+    "donts": [
+      "Don't build a generic SaaS dashboard assembled from interchangeable metric cards.",
+      "Don't create a video-game or betting HUD filled with competing overlays.",
+      "Don't copy Arsenal crests, kit graphics, proprietary-looking terminology, or brand treatment."
+    ]
+  }
+}

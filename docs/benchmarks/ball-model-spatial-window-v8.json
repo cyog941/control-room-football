@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "dataset": "SoccerNet Game State",
+  "sequence": "SNGS-033",
+  "dataset_version": "1.3",
+  "status": "passed",
+  "ground_truth_ball_frames": 30,
+  "predicted_ball_frames": 28,
+  "coobserved_ball_frames": 28,
+  "image_matched_ball_frames": 24,
+  "precision": 0.8571428571428571,
+  "recall": 0.8,
+  "median_center_error_px": 2.038611043042767,
+  "p95_center_error_px": 78.63322183986017,
+  "mapped_image_matches": 24,
+  "median_pitch_error_m": 0.18514067885698104,
+  "reasons": []
+}

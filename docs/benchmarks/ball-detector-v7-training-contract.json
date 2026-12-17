@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v7-broader-match-training",
+  "registered_at": "2026-07-27T01:16:00Z",
+  "registration_policy": "training_lineage_hyperparameters_splits_and_release_gates_frozen_before_validation_qualification_or_test_download",
+  "purpose": "Retrain the compact ball proposal model on broader match diversity after the v6 one-shot test showed that correct candidates were usually present but poorly ranked.",
+  "model_ownership_boundary": {
+    "architecture": "Ultralytics YOLO26n with a P2 detection head",
+    "upstream_pretrained_weights_sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "control_room_initial_checkpoint_path": "artifacts/ball-training/yolo26n-p2-match-separated-v3/weights/best.pt",
+    "control_room_initial_checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+    "control_room_initial_training_evidence_sha256": "f2bb55b7d7580c7e5aa7e5c7b069cc54561f98c0042c22814c8294145ea6f744",
+    "statement": "Control Room owns the football-specific dataset construction, fine-tuned weights, causal tracking, spatial filtering, evaluation, and decision layer; the neural architecture and original generic initialization are upstream components."
+  },
+  "training_dataset": {
+    "dataset": "SoccerNet Game State",
+    "dataset_version": "1.3",
+    "frame_stride": 5,
+    "tile_size": 640,
+    "full_frame_grid_policy": "identical overlapping grid for positive and negative regions",
+    "train_sequences": [
+      "SNGS-021",
+      "SNGS-022",
+      "SNGS-023",
+      "SNGS-024",
+      "SNGS-025",
+      "SNGS-026",
+      "SNGS-027",
+      "SNGS-028",
+      "SNGS-040",
+      "SNGS-050",
+      "SNGS-059",
+      "SNGS-078",
+      "SNGS-085",
+      "SNGS-086",
+      "SNGS-087",
+      "SNGS-088",
+      "SNGS-089",
+      "SNGS-090",
+      "SNGS-094",
+      "SNGS-095",
+      "SNGS-096"
+    ],
+    "validation_sequences": [
+      "SNGS-091"
+    ],
+    "test_assets_in_training_dataset": "physically_absent"
+  },
+  "frozen_training": {
+    "architecture": "yolo26n-p2.yaml",
+    "initial_checkpoint": "control_room_v3_best",
+    "checkpoint_selection": "validation_mAP50-95",
+    "epochs": 20,
+    "patience": 7,
+    "batch_size": 8,
+    "image_size": 640,
+    "optimizer": "AdamW",
+    "initial_learning_rate": 0.001,
+    "final_learning_rate_fraction": 0.01,
+    "weight_decay": 0.0005,
+    "mosaic": 0.5,
+    "translate": 0.2,
+    "scale": 0.25,
+    "horizontal_flip_probability": 0.5,
+    "close_mosaic_epochs": 3,
+    "warmup_epochs": 2.0,
+    "seed": 41,
+    "device": "mps"
+  },
+  "policy_selection": {
+    "development_sequences": [
+      "SNGS-033-professional-replay",
+      "SNGS-085",
+      "SNGS-086",
+      "SNGS-087",
+      "SNGS-088",
+      "SNGS-089",
+      "SNGS-090",
+      "SNGS-094",
+      "SNGS-095",
+      "SNGS-096"
+    ],
+    "additional_validation_sequence": "SNGS-091",
+    "allowed_changes": [
+      "detector confidence thresholds",
+      "causal temporal policy",
+      "pitch-boundary filter"
+    ],
+    "freeze_required_before_qualification_access": true
+  },
+  "qualification_gate": {
+    "sequence": "SNGS-092",
+    "asset_status_at_registration": "not_downloaded_not_inspected",
+    "frame_stride": 1,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "qualification_only_no_parameter_selection",
+    "required_before_test_access": "passed"
+  },
+  "release_gate": {
+    "sequence": "SNGS-093",
+    "asset_status_at_registration": "not_downloaded_not_inspected",
+    "frame_stride": 1,
+    "maximum_center_error_px": 25.0,
+    "minimum_full_frame_precision": 0.8,
+    "minimum_full_frame_recall": 0.7,
+    "policy": "one_shot_held_out_sequence",
+    "integration_requires_status": "passed"
+  },
+  "data_policy": "SoccerNet assets and all derived images, video, labels, calibration, candidates, and checkpoints remain local under the dataset terms."
+}

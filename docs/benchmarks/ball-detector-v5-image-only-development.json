@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "yolo26n-p2-match-separated-v5-full-rate-policy",
+  "status": "failed",
+  "purpose": "Test whether a full-rate image-only causal policy could replace v4 without retraining the detector.",
+  "selection_policy": "maximize_minimum_sequence_f1_subject_to_every_sequence_passing_precision_and_recall_gates",
+  "candidate_policy_count": 480,
+  "passing_policy_count": 0,
+  "candidate_floor": 0.001,
+  "tile_size": 640,
+  "maximum_center_error_px": 25.0,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "checkpoint_sha256": "9fa63498f13292dbca43ef36d2b9dbf73714d2f8d77489f4d86a1c057c180a18",
+  "training_evidence_sha256": "f2bb55b7d7580c7e5aa7e5c7b069cc54561f98c0042c22814c8294145ea6f744",
+  "leading_candidate": {
+    "temporal_config": {
+      "activation_threshold": 0.15,
+      "continuation_threshold": 0.04,
+      "continuity_weight": 1.0,
+      "maximum_displacement_px_per_sample": 160.0,
+      "maximum_gap_samples": 0,
+      "nominal_frame_step": 5,
+      "use_velocity": true
+    },
+    "minimum_sequence_f1": 0.8025594149908593,
+    "failed_sequences": [
+      {
+        "sequence": "SNGS-033-professional-replay",
+        "precision": 0.9807692307692307,
+        "recall": 0.68
+      },
+      {
+        "sequence": "SNGS-095",
+        "precision": 0.7504215851602024,
+        "recall": 0.9118852459016393
+      },
+      {
+        "sequence": "SNGS-087",
+        "precision": 0.7555938037865749,
+        "recall": 0.8557504873294347
+      }
+    ]
+  },
+  "decision": "not_integrated_add_pitch_context_before_fresh_qualification"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "status": "released",
+  "experiment_id": "yolo26n-p2-match-separated-v7-spatial-full-rate-policy",
+  "test_run_id": "yolo26n-p2-match-separated-v7-spatial-one-shot-test",
+  "contract_sha256": "93e5b4c4a1211a7d9e76f9a41f378a5dcb9fb7bcb883e509b49eee4e7fce5b56",
+  "training_evidence_sha256": "73704ea8d6b6c2468b225918d4fd6b22d54aa6e25959109282bb1b0c2334f8b6",
+  "development_evidence_sha256": "5825e03ca0b44bf7d09a3dd929b373f9463185b420eae228536e67ac26cab040",
+  "qualification_evidence_sha256": "e76831e2ade23756ac48bef4c3af599eb90be4160615ecead75c9010ecf75c7e",
+  "test_evidence_sha256": "d6a670c1537e4292fe4587915d10ee100a9a4608655487faf6c3cdede496c6d3",
+  "checkpoint_sha256": "3b77d865e339c049b972fa6756b2c462bec43fd2a8674e035e1266cb3ad3f7fd",
+  "product_release_evidence_sha256": "a1daaf415c04f25c6190d226e0b74e83a1abec7003d583a89425369ec27662c3",
+  "product_tracks_sha256": "26e6323d89a53fb67b77c984a1d7cc82eed00a68ecc78cefe58118b02c43b31d",
+  "product_metrics_sha256": "ef03bdff30abfdb479659f52de41ca63a67516cc20df8542e6d2187d49946390",
+  "product_pitch_control_sha256": "197086b13d538e0e515124ec483bdf0cb7b5ea0c2c9863d918c29e5a7d1990ea",
+  "product_window": {
+    "sequence": "SNGS-033",
+    "frames": 30,
+    "ball_precision": 1.0,
+    "ball_recall": 0.9,
+    "reference_state_recall": 0.9,
+    "possession_team_agreement": 0.8518518518518519
+  },
+  "integration": "Coach View replay artifacts promoted only after unchanged qualification and one-shot test passes",
+  "data_policy": "Licensed source footage, labels, caches, checkpoints, and derived tracks remain local."
+}

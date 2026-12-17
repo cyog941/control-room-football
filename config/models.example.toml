@@ -1,0 +1,11 @@
+[vision]
+backend = "roboflow_sports_research"
+player_model = "models/football-player-detection.pt"
+pitch_model = "models/football-pitch-detection.pt"
+device = "mps"
+
+[licensing]
+sports = "MIT"
+ultralytics = "AGPL-3.0 research dependency"
+proprietary_deployment = "Replace or commercially license the detector"
+

@@ -1,0 +1,82 @@
+{
+  "base_contract_path": "docs/benchmarks/ball-reacquisition-verifier-v10-development-contract.json",
+  "base_contract_sha256": "26bf129b4603d32fdbc18c8fb4cf1ad09c6c447744ac2ddd6bdaee36f622a985",
+  "checkpoint_path": "artifacts/ball-training/ball-reacquisition-verifier-v11/final/model.pt",
+  "checkpoint_sha256": "c1ee845b3b920d3651a0e4b16da322718d37e55c3a1c42aabb992de12e90c1ab",
+  "dataset_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v10-dataset.json",
+  "dataset_evidence_sha256": "9761acbaa9780ea9ad2b6a7defc2eb79b8393e1b6218b6353743757e6e68d0e6",
+  "dependency_versions": {
+    "opencv-python-headless": "4.13.0.92",
+    "supervision": "0.27.0.post2",
+    "torch": "2.13.0",
+    "ultralytics": "8.4.104"
+  },
+  "device": "mps",
+  "epochs_completed": 19,
+  "experiment_id": "ball-reacquisition-verifier-v11",
+  "hardware": "Darwin 27.0.0, arm64",
+  "limitations": [
+    "The checkpoint has not seen qualification or test match data.",
+    "Qualification is required before any test access.",
+    "Product non-regression remains required before promotion."
+  ],
+  "minimum_normalized_candidate_area": 7.233796296296296e-05,
+  "negative_example_count": 331,
+  "normalization": {
+    "mean": [
+      -1.212111654379189,
+      0.6103274502575853,
+      0.7314938650674426,
+      0.40881217259455227,
+      0.10870594023408416,
+      0.5361515878095717
+    ],
+    "standard_deviation": [
+      0.5991024424918618,
+      3.0592201621273563,
+      2.89176145281781,
+      0.6885899681324216,
+      0.15569642385888874,
+      0.12735709476623586
+    ]
+  },
+  "policy_contract_path": "docs/benchmarks/ball-reacquisition-verifier-v11-size-policy-contract.json",
+  "policy_contract_sha256": "df42ad99c6f20125b3d1952e8d5c386c81a2d21b3dfd3e0572ea8c50fb176a34",
+  "policy_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v11-size-policy-development.json",
+  "policy_evidence_sha256": "b6f996ae4d1ae358da2a20d892ace1024c063adcc97deb7f961863fa9ccf0e71",
+  "positive_example_count": 7097,
+  "pretrained_visual_weights_loaded": false,
+  "probability_threshold": 0.07,
+  "qualification_access_status": "not_downloaded_not_inspected",
+  "qualification_sequence": "SNGS-080",
+  "schema_version": "1.0",
+  "seed": 41,
+  "status": "trained_development_only",
+  "test_access_status": "not_downloaded_not_inspected",
+  "test_sequence": "SNGS-083",
+  "training_example_count": 7428,
+  "training_losses": [
+    0.05620302188505585,
+    0.043893066271497604,
+    0.036698556777468985,
+    0.032592158315238866,
+    0.0327936565452323,
+    0.03198310004433895,
+    0.02966691808277058,
+    0.029337626279571972,
+    0.029023517358508492,
+    0.029030884088979463,
+    0.02951882752516158,
+    0.028391306377309397,
+    0.028611963465368484,
+    0.028213999567650697,
+    0.028296512474873147,
+    0.027894663906821205,
+    0.027907352806277087,
+    0.02761799386162341,
+    0.02724480589748424
+  ],
+  "training_module_path": "analytics/vision/src/control_room_vision/ball_reacquisition_training.py",
+  "training_module_sha256": "fcf471c8e3098b8fae028a885e075ba8b462a1938b46d4011833dd305082d670",
+  "training_sequence_count": 15
+}

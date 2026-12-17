@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "7da7770a4588ccec9ae094d7b3c9171fd3f84061e52b1c8bad0459bca06e060d",
+  "referenced_asset_file_count": 39600,
+  "schema_version": "1.0",
+  "status": "passed",
+  "test_asset_file_count": 0,
+  "test_sample_count": 0,
+  "test_sequence_count": 0,
+  "train_sample_count": 18900,
+  "train_sequence_count": 21,
+  "validation_sample_count": 900,
+  "validation_sequence_count": 1
+}

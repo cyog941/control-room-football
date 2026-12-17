@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "dataset": "SoccerNet Game State",
+  "sequence": "SNGS-033",
+  "dataset_version": "1.3",
+  "status": "passed",
+  "image_matches": 446,
+  "mapped_matches": 446,
+  "mapping_coverage": 1.0,
+  "median_error_m": 0.3617523686564099,
+  "p95_error_m": 1.7263205810965272,
+  "within_5m_rate": 1.0,
+  "reasons": []
+}

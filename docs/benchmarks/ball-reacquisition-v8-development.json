@@ -1,0 +1,1410 @@
+{
+  "base_policy_contract_path": "docs/benchmarks/ball-detector-v7-spatial-policy-contract.json",
+  "base_policy_contract_sha256": "93e5b4c4a1211a7d9e76f9a41f378a5dcb9fb7bcb883e509b49eee4e7fce5b56",
+  "candidate_policy_count": 10,
+  "candidates": [
+    {
+      "sequences": [
+        {
+          "f1": 0.796875,
+          "frame_stride": 1,
+          "precision": 0.9622641509433962,
+          "recall": 0.68,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.9431734317343174,
+          "frame_stride": 1,
+          "precision": 0.9565868263473054,
+          "recall": 0.9301310043668122,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.8996815286624203,
+          "frame_stride": 1,
+          "precision": 0.905448717948718,
+          "recall": 0.8939873417721519,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8854667949951878,
+          "frame_stride": 1,
+          "precision": 0.8745247148288974,
+          "recall": 0.8966861598440545,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.9014972419227739,
+          "frame_stride": 1,
+          "precision": 0.9549248747913188,
+          "recall": 0.8537313432835821,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8962722852512156,
+          "frame_stride": 1,
+          "precision": 0.9325463743676222,
+          "recall": 0.8627145085803433,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8502139800285307,
+          "frame_stride": 1,
+          "precision": 0.8587896253602305,
+          "recall": 0.8418079096045198,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9344262295081966,
+          "frame_stride": 1,
+          "precision": 0.9359605911330049,
+          "recall": 0.9328968903436988,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9532567049808429,
+          "frame_stride": 1,
+          "precision": 0.9779874213836478,
+          "recall": 0.929745889387145,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.927920463960232,
+          "frame_stride": 1,
+          "precision": 0.9427609427609428,
+          "recall": 0.9135399673735726,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8666085440278988,
+          "frame_stride": 1,
+          "precision": 0.8524871355060034,
+          "recall": 0.8812056737588653,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9362992922143579,
+          "frame_stride": 1,
+          "precision": 0.9241516966067864,
+          "recall": 0.9487704918032787,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9666329625884732,
+          "frame_stride": 1,
+          "precision": 0.9676113360323887,
+          "recall": 0.9656565656565657,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.05,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.844106463878327,
+          "frame_stride": 1,
+          "precision": 0.9823008849557522,
+          "recall": 0.74,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.941611234294161,
+          "frame_stride": 1,
+          "precision": 0.9564564564564565,
+          "recall": 0.9272197962154294,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9045709703287891,
+          "frame_stride": 1,
+          "precision": 0.9170731707317074,
+          "recall": 0.8924050632911392,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8897485493230174,
+          "frame_stride": 1,
+          "precision": 0.8829174664107485,
+          "recall": 0.8966861598440545,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.9020537124802529,
+          "frame_stride": 1,
+          "precision": 0.9580536912751678,
+          "recall": 0.8522388059701492,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8999186330349878,
+          "frame_stride": 1,
+          "precision": 0.9404761904761905,
+          "recall": 0.8627145085803433,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.849785407725322,
+          "frame_stride": 1,
+          "precision": 0.8608695652173913,
+          "recall": 0.8389830508474576,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9342105263157894,
+          "frame_stride": 1,
+          "precision": 0.9388429752066115,
+          "recall": 0.9296235679214403,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9532567049808429,
+          "frame_stride": 1,
+          "precision": 0.9779874213836478,
+          "recall": 0.929745889387145,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.927920463960232,
+          "frame_stride": 1,
+          "precision": 0.9427609427609428,
+          "recall": 0.9135399673735726,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8661417322834646,
+          "frame_stride": 1,
+          "precision": 0.8549222797927462,
+          "recall": 0.8776595744680851,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9352226720647773,
+          "frame_stride": 1,
+          "precision": 0.924,
+          "recall": 0.9467213114754098,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9666329625884732,
+          "frame_stride": 1,
+          "precision": 0.9676113360323887,
+          "recall": 0.9656565656565657,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.075,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.844106463878327,
+          "frame_stride": 1,
+          "precision": 0.9823008849557522,
+          "recall": 0.74,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.937592867756315,
+          "frame_stride": 1,
+          "precision": 0.9575113808801214,
+          "recall": 0.9184861717612809,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9061488673139159,
+          "frame_stride": 1,
+          "precision": 0.9271523178807947,
+          "recall": 0.8860759493670886,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.888673765730881,
+          "frame_stride": 1,
+          "precision": 0.8826923076923077,
+          "recall": 0.8947368421052632,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.9011857707509882,
+          "frame_stride": 1,
+          "precision": 0.957983193277311,
+          "recall": 0.8507462686567164,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8977272727272728,
+          "frame_stride": 1,
+          "precision": 0.9357021996615905,
+          "recall": 0.8627145085803433,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8477011494252874,
+          "frame_stride": 1,
+          "precision": 0.8625730994152047,
+          "recall": 0.8333333333333334,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9366255144032921,
+          "frame_stride": 1,
+          "precision": 0.9420529801324503,
+          "recall": 0.9312602291325696,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9539877300613497,
+          "frame_stride": 1,
+          "precision": 0.9795275590551181,
+          "recall": 0.929745889387145,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.929460580912863,
+          "frame_stride": 1,
+          "precision": 0.9459459459459459,
+          "recall": 0.9135399673735726,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8659070990359334,
+          "frame_stride": 1,
+          "precision": 0.8561525129982669,
+          "recall": 0.875886524822695,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9352226720647773,
+          "frame_stride": 1,
+          "precision": 0.924,
+          "recall": 0.9467213114754098,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9676113360323887,
+          "frame_stride": 1,
+          "precision": 0.9695740365111561,
+          "recall": 0.9656565656565657,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.1,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8352490421455938,
+          "frame_stride": 1,
+          "precision": 0.9819819819819819,
+          "recall": 0.7266666666666667,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.937592867756315,
+          "frame_stride": 1,
+          "precision": 0.9575113808801214,
+          "recall": 0.9184861717612809,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9052631578947369,
+          "frame_stride": 1,
+          "precision": 0.9270315091210614,
+          "recall": 0.884493670886076,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.888673765730881,
+          "frame_stride": 1,
+          "precision": 0.8826923076923077,
+          "recall": 0.8947368421052632,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.9011857707509882,
+          "frame_stride": 1,
+          "precision": 0.957983193277311,
+          "recall": 0.8507462686567164,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8977272727272728,
+          "frame_stride": 1,
+          "precision": 0.9357021996615905,
+          "recall": 0.8627145085803433,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8477011494252874,
+          "frame_stride": 1,
+          "precision": 0.8625730994152047,
+          "recall": 0.8333333333333334,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9357495881383855,
+          "frame_stride": 1,
+          "precision": 0.9419568822553898,
+          "recall": 0.9296235679214403,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9485011529592622,
+          "frame_stride": 1,
+          "precision": 0.9762658227848101,
+          "recall": 0.922272047832586,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.929460580912863,
+          "frame_stride": 1,
+          "precision": 0.9459459459459459,
+          "recall": 0.9135399673735726,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8659070990359334,
+          "frame_stride": 1,
+          "precision": 0.8561525129982669,
+          "recall": 0.875886524822695,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9352226720647773,
+          "frame_stride": 1,
+          "precision": 0.924,
+          "recall": 0.9467213114754098,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9665653495440729,
+          "frame_stride": 1,
+          "precision": 0.9695121951219512,
+          "recall": 0.9636363636363636,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.125,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8352490421455938,
+          "frame_stride": 1,
+          "precision": 0.9819819819819819,
+          "recall": 0.7266666666666667,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.941351150705271,
+          "frame_stride": 1,
+          "precision": 0.9606060606060606,
+          "recall": 0.9228529839883551,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9052631578947369,
+          "frame_stride": 1,
+          "precision": 0.9270315091210614,
+          "recall": 0.884493670886076,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.888673765730881,
+          "frame_stride": 1,
+          "precision": 0.8826923076923077,
+          "recall": 0.8947368421052632,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.899604743083004,
+          "frame_stride": 1,
+          "precision": 0.9563025210084034,
+          "recall": 0.8492537313432836,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8977272727272728,
+          "frame_stride": 1,
+          "precision": 0.9357021996615905,
+          "recall": 0.8627145085803433,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8472622478386168,
+          "frame_stride": 1,
+          "precision": 0.8647058823529412,
+          "recall": 0.8305084745762712,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9372937293729372,
+          "frame_stride": 1,
+          "precision": 0.9450915141430949,
+          "recall": 0.9296235679214403,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9461538461538461,
+          "frame_stride": 1,
+          "precision": 0.9746434231378764,
+          "recall": 0.9192825112107623,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.9317803660565723,
+          "frame_stride": 1,
+          "precision": 0.9507640067911715,
+          "recall": 0.9135399673735726,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8659070990359334,
+          "frame_stride": 1,
+          "precision": 0.8561525129982669,
+          "recall": 0.875886524822695,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9352226720647773,
+          "frame_stride": 1,
+          "precision": 0.924,
+          "recall": 0.9467213114754098,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9665653495440729,
+          "frame_stride": 1,
+          "precision": 0.9695121951219512,
+          "recall": 0.9636363636363636,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.15,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8352490421455938,
+          "frame_stride": 1,
+          "precision": 0.9819819819819819,
+          "recall": 0.7266666666666667,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.941351150705271,
+          "frame_stride": 1,
+          "precision": 0.9606060606060606,
+          "recall": 0.9228529839883551,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9123669123669125,
+          "frame_stride": 1,
+          "precision": 0.9456706281833617,
+          "recall": 0.8813291139240507,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8852140077821012,
+          "frame_stride": 1,
+          "precision": 0.883495145631068,
+          "recall": 0.8869395711500975,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.8978622327790974,
+          "frame_stride": 1,
+          "precision": 0.9561551433389545,
+          "recall": 0.8462686567164179,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8959349593495933,
+          "frame_stride": 1,
+          "precision": 0.9354838709677419,
+          "recall": 0.859594383775351,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8484848484848485,
+          "frame_stride": 1,
+          "precision": 0.8672566371681416,
+          "recall": 0.8305084745762712,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9372937293729372,
+          "frame_stride": 1,
+          "precision": 0.9450915141430949,
+          "recall": 0.9296235679214403,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9429012345679012,
+          "frame_stride": 1,
+          "precision": 0.9744816586921851,
+          "recall": 0.9133034379671151,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.9324437030859049,
+          "frame_stride": 1,
+          "precision": 0.9539249146757679,
+          "recall": 0.9119086460032626,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8561278863232683,
+          "frame_stride": 1,
+          "precision": 0.8576512455516014,
+          "recall": 0.8546099290780141,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9341438703140831,
+          "frame_stride": 1,
+          "precision": 0.9238476953907816,
+          "recall": 0.944672131147541,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9654471544715447,
+          "frame_stride": 1,
+          "precision": 0.9713701431492843,
+          "recall": 0.9595959595959596,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.2,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8307692307692308,
+          "frame_stride": 1,
+          "precision": 0.9818181818181818,
+          "recall": 0.72,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.9389880952380953,
+          "frame_stride": 1,
+          "precision": 0.9604261796042618,
+          "recall": 0.9184861717612809,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9073010664479081,
+          "frame_stride": 1,
+          "precision": 0.9420783645655877,
+          "recall": 0.875,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8841285296981499,
+          "frame_stride": 1,
+          "precision": 0.8832684824902723,
+          "recall": 0.884990253411306,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.8952380952380953,
+          "frame_stride": 1,
+          "precision": 0.9559322033898305,
+          "recall": 0.8417910447761194,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8964955175224123,
+          "frame_stride": 1,
+          "precision": 0.9385665529010239,
+          "recall": 0.858034321372855,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8484848484848485,
+          "frame_stride": 1,
+          "precision": 0.8672566371681416,
+          "recall": 0.8305084745762712,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9372937293729372,
+          "frame_stride": 1,
+          "precision": 0.9450915141430949,
+          "recall": 0.9296235679214403,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9429012345679012,
+          "frame_stride": 1,
+          "precision": 0.9744816586921851,
+          "recall": 0.9133034379671151,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.9315525876460767,
+          "frame_stride": 1,
+          "precision": 0.9538461538461539,
+          "recall": 0.9102773246329527,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8568872987477638,
+          "frame_stride": 1,
+          "precision": 0.8646209386281588,
+          "recall": 0.849290780141844,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9330628803245435,
+          "frame_stride": 1,
+          "precision": 0.9236947791164659,
+          "recall": 0.9426229508196722,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9643947100712107,
+          "frame_stride": 1,
+          "precision": 0.9713114754098361,
+          "recall": 0.9575757575757575,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.25,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8307692307692308,
+          "frame_stride": 1,
+          "precision": 0.9818181818181818,
+          "recall": 0.72,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.9389880952380953,
+          "frame_stride": 1,
+          "precision": 0.9604261796042618,
+          "recall": 0.9184861717612809,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9064039408866996,
+          "frame_stride": 1,
+          "precision": 0.9419795221843004,
+          "recall": 0.8734177215189873,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8756121449559254,
+          "frame_stride": 1,
+          "precision": 0.8799212598425197,
+          "recall": 0.8713450292397661,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.8952380952380953,
+          "frame_stride": 1,
+          "precision": 0.9559322033898305,
+          "recall": 0.8417910447761194,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8964955175224123,
+          "frame_stride": 1,
+          "precision": 0.9385665529010239,
+          "recall": 0.858034321372855,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8484848484848485,
+          "frame_stride": 1,
+          "precision": 0.8672566371681416,
+          "recall": 0.8305084745762712,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9370860927152317,
+          "frame_stride": 1,
+          "precision": 0.948073701842546,
+          "recall": 0.9263502454991817,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9243959469992206,
+          "frame_stride": 1,
+          "precision": 0.9657980456026058,
+          "recall": 0.8863976083707026,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.9297658862876254,
+          "frame_stride": 1,
+          "precision": 0.9536878216123499,
+          "recall": 0.9070146818923328,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8522522522522522,
+          "frame_stride": 1,
+          "precision": 0.8663003663003663,
+          "recall": 0.8386524822695035,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9330628803245435,
+          "frame_stride": 1,
+          "precision": 0.9236947791164659,
+          "recall": 0.9426229508196722,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9643947100712107,
+          "frame_stride": 1,
+          "precision": 0.9713114754098361,
+          "recall": 0.9575757575757575,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.3,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8307692307692308,
+          "frame_stride": 1,
+          "precision": 0.9818181818181818,
+          "recall": 0.72,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.9259536275243082,
+          "frame_stride": 1,
+          "precision": 0.9523076923076923,
+          "recall": 0.901018922852984,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9042904290429041,
+          "frame_stride": 1,
+          "precision": 0.9448275862068966,
+          "recall": 0.8670886075949367,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8745098039215686,
+          "frame_stride": 1,
+          "precision": 0.8796844181459567,
+          "recall": 0.8693957115009746,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.8943606036536934,
+          "frame_stride": 1,
+          "precision": 0.9558573853989814,
+          "recall": 0.8402985074626865,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8937908496732027,
+          "frame_stride": 1,
+          "precision": 0.9382504288164666,
+          "recall": 0.8533541341653667,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8484848484848485,
+          "frame_stride": 1,
+          "precision": 0.8672566371681416,
+          "recall": 0.8305084745762712,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9370860927152317,
+          "frame_stride": 1,
+          "precision": 0.948073701842546,
+          "recall": 0.9263502454991817,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.9227166276346604,
+          "frame_stride": 1,
+          "precision": 0.9656862745098039,
+          "recall": 0.8834080717488789,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.9288702928870293,
+          "frame_stride": 1,
+          "precision": 0.9536082474226805,
+          "recall": 0.9053833605220228,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8512173128944995,
+          "frame_stride": 1,
+          "precision": 0.8660550458715597,
+          "recall": 0.8368794326241135,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9330628803245435,
+          "frame_stride": 1,
+          "precision": 0.9236947791164659,
+          "recall": 0.9426229508196722,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9612244897959185,
+          "frame_stride": 1,
+          "precision": 0.9711340206185567,
+          "recall": 0.9515151515151515,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.4,
+        "use_velocity": true
+      }
+    },
+    {
+      "sequences": [
+        {
+          "f1": 0.8307692307692308,
+          "frame_stride": 1,
+          "precision": 0.9818181818181818,
+          "recall": 0.72,
+          "sequence": "SNGS-033"
+        },
+        {
+          "f1": 0.9227306826706676,
+          "frame_stride": 1,
+          "precision": 0.9520123839009288,
+          "recall": 0.8951965065502183,
+          "sequence": "SNGS-085"
+        },
+        {
+          "f1": 0.9024793388429752,
+          "frame_stride": 1,
+          "precision": 0.9446366782006921,
+          "recall": 0.8639240506329114,
+          "sequence": "SNGS-086"
+        },
+        {
+          "f1": 0.8738828202581926,
+          "frame_stride": 1,
+          "precision": 0.8906882591093117,
+          "recall": 0.8576998050682261,
+          "sequence": "SNGS-087"
+        },
+        {
+          "f1": 0.8885350318471337,
+          "frame_stride": 1,
+          "precision": 0.9522184300341296,
+          "recall": 0.8328358208955224,
+          "sequence": "SNGS-088"
+        },
+        {
+          "f1": 0.8937908496732027,
+          "frame_stride": 1,
+          "precision": 0.9382504288164666,
+          "recall": 0.8533541341653667,
+          "sequence": "SNGS-089"
+        },
+        {
+          "f1": 0.8484848484848485,
+          "frame_stride": 1,
+          "precision": 0.8672566371681416,
+          "recall": 0.8305084745762712,
+          "sequence": "SNGS-090"
+        },
+        {
+          "f1": 0.9353233830845771,
+          "frame_stride": 1,
+          "precision": 0.9478991596638655,
+          "recall": 0.9230769230769231,
+          "sequence": "SNGS-091"
+        },
+        {
+          "f1": 0.921875,
+          "frame_stride": 1,
+          "precision": 0.9656301145662848,
+          "recall": 0.8819133034379671,
+          "sequence": "SNGS-092"
+        },
+        {
+          "f1": 0.9288702928870293,
+          "frame_stride": 1,
+          "precision": 0.9536082474226805,
+          "recall": 0.9053833605220228,
+          "sequence": "SNGS-093"
+        },
+        {
+          "f1": 0.8501805054151624,
+          "frame_stride": 1,
+          "precision": 0.8658088235294118,
+          "recall": 0.8351063829787234,
+          "sequence": "SNGS-094"
+        },
+        {
+          "f1": 0.9306122448979592,
+          "frame_stride": 1,
+          "precision": 0.926829268292683,
+          "recall": 0.9344262295081968,
+          "sequence": "SNGS-095"
+        },
+        {
+          "f1": 0.9612244897959185,
+          "frame_stride": 1,
+          "precision": 0.9711340206185567,
+          "recall": 0.9515151515151515,
+          "sequence": "SNGS-096"
+        }
+      ],
+      "temporal_config": {
+        "activation_threshold": 0.05,
+        "continuation_threshold": 0.001,
+        "continuity_weight": 1.0,
+        "maximum_displacement_px_per_sample": 120.0,
+        "maximum_gap_samples": 2,
+        "nominal_frame_step": 5,
+        "reacquisition_threshold": 0.5,
+        "use_velocity": true
+      }
+    }
+  ],
+  "contract_path": "docs/benchmarks/ball-reacquisition-v8-development-contract.json",
+  "contract_sha256": "654ac6e1ff289e7e89f28e6f51b442e25b395c58b4b728b99ccb74d0f13f896c",
+  "dependency_versions": {
+    "opencv-python-headless": "4.13.0.92",
+    "supervision": "0.27.0.post2",
+    "torch": "2.13.0",
+    "ultralytics": "8.4.104"
+  },
+  "development_sources": [
+    {
+      "candidate_cache_sha256": "d7a52ed704c2a69c6a9ee638791f9461850ec7c7595ffa154200ee9035c6a1c5",
+      "candidate_sequence": "SNGS-033-professional-replay",
+      "frame_count": 150,
+      "ground_truth_ball_frames": 150,
+      "homographies_sha256": "2265f1aea694579afb52f28d0b4ec95ed0a341bfec7f9cbf4915c757f6bedcd2",
+      "labels_sha256": "caa65b1f251e23e24a892f3b2773a9a74e068669843a5649b16ea3e319d740de",
+      "sequence": "SNGS-033"
+    },
+    {
+      "candidate_cache_sha256": "56066d07991b778850137af9c191d1156ef6990149f6f7aec5caba6b6ecade7a",
+      "candidate_sequence": "SNGS-085",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 687,
+      "homographies_sha256": "716e19cebdca59d53b745f35efddbb32d52475d85e902b7a55fd0656dac16fc7",
+      "labels_sha256": "a01485ee709a561e0198067151bdb9c0925ef0289c0e979c3d9722c9d5fadfd1",
+      "sequence": "SNGS-085"
+    },
+    {
+      "candidate_cache_sha256": "814bb5693b1a141ad6d7946a85f8e09dce60735c7897a163f6b0e6ae06b65b4b",
+      "candidate_sequence": "SNGS-086",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 632,
+      "homographies_sha256": "2fc916858693bf3a1e98892cc6bc923d9a4374e3916eace2094067bca5a34bb7",
+      "labels_sha256": "27c8c3e8db0668a3081a3c8e6fbc6c9f008650fe89f914df902deb3d281276c6",
+      "sequence": "SNGS-086"
+    },
+    {
+      "candidate_cache_sha256": "36da289a6a92c52905dd45a974dcb9d65a06bc85e004c4fa06c892b042bb0999",
+      "candidate_sequence": "SNGS-087",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 513,
+      "homographies_sha256": "c28bda4744cb2fd7659a1db64b4fe404a4be790e31f61102833c40c26f1b62d5",
+      "labels_sha256": "ac9b1b4577f8da99659461f16f7e5edd533d963af6545aa593d2636cf0749982",
+      "sequence": "SNGS-087"
+    },
+    {
+      "candidate_cache_sha256": "580c8cbbc8c96cd249958b86acde8f9dd4e89c3d2cded4a470215fb2c44ed934",
+      "candidate_sequence": "SNGS-088",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 670,
+      "homographies_sha256": "696c93887f9206a24a51432ec44c5992173c6b07e21071518e092dfaa648884c",
+      "labels_sha256": "af2644b0e566a4ef4f20fec8d6124ff86d9db9f0b8d8208473e9983a732710c4",
+      "sequence": "SNGS-088"
+    },
+    {
+      "candidate_cache_sha256": "568ddf825e4dfbcd0a7390b3384f06716a7dc752f766ec4bca19ba6019158f05",
+      "candidate_sequence": "SNGS-089",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 641,
+      "homographies_sha256": "80c3b5809241d7b6ed8ade5062927aca6c2e14f06a7cda353dd5536e5408bbea",
+      "labels_sha256": "6bf622c8a38df9be916e3ac4b859af4dcd155d6686772cd8bb012967d95cdd61",
+      "sequence": "SNGS-089"
+    },
+    {
+      "candidate_cache_sha256": "49276a0ebfac1a6bf6758ef16f71404582a369b758266f09d6588d154a822239",
+      "candidate_sequence": "SNGS-090",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 354,
+      "homographies_sha256": "184c185fbe24fa2f281472c0e35908574acae7edcdc6001fb48c8e52680e1029",
+      "labels_sha256": "a141987e27794bfa7945ce1710629d43776aeaac25399d3f1e57de7d6959b4e5",
+      "sequence": "SNGS-090"
+    },
+    {
+      "candidate_cache_sha256": "9e20c85b0b81bdbc20eb1c3b38cf0a9a20eb0aba7d2c86669c307942a02a8b32",
+      "candidate_sequence": "SNGS-091",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 611,
+      "homographies_sha256": "941b1f848348f7302291aac482ab2b72056f2c532f665d6f45334481b060bbab",
+      "labels_sha256": "2133425cf337dd928e5a44ccda8f59e4a8cf075bc59e449609326f03b850abe8",
+      "sequence": "SNGS-091"
+    },
+    {
+      "candidate_cache_sha256": "cbf72904a7150efd0c9105eb99e3c27e2486d05ea24e2403683d3d0f6a1bc1c5",
+      "candidate_sequence": "SNGS-092",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 669,
+      "homographies_sha256": "5e05bceacc9981b8538cbf7dae59c61a79afd895ede7b880c6f1cac162438e8f",
+      "labels_sha256": "4471cef0cb737e678dc28ec2eedbb5ccb768e36f5f111a4ca3a626bef5dc9784",
+      "sequence": "SNGS-092"
+    },
+    {
+      "candidate_cache_sha256": "1777301ec70238e018eaa396dcdf3ad706d55027f67daf3e73f681d116bdbe46",
+      "candidate_sequence": "SNGS-093",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 613,
+      "homographies_sha256": "552835d5dbbf7b24c2de7fd428e3d1d4299adc7f6782267ebbdbcb3df31e8fc6",
+      "labels_sha256": "a189e2f0e2987f3824852e0a4bc95429042646e9661ab6adc2d3dad124188d12",
+      "sequence": "SNGS-093"
+    },
+    {
+      "candidate_cache_sha256": "c8069dea3ae83f237a9cf74901e16064caa2453cff5768bb534960e7f747f828",
+      "candidate_sequence": "SNGS-094",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 564,
+      "homographies_sha256": "f32e97e2fd9856fccbb4d3d0b7ffe172d2714a54fbe6b1c2b041fde14df37e9f",
+      "labels_sha256": "a63db10119314bc19f766463372518348ac166e4c7ef9761bdb62eee915c5752",
+      "sequence": "SNGS-094"
+    },
+    {
+      "candidate_cache_sha256": "94414fa0e67812885f07d66a67d9615a3869a5f903e0d843d77dffca93946801",
+      "candidate_sequence": "SNGS-095",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 488,
+      "homographies_sha256": "425f2598bd09c71b1cbaafb13aa6a1efbefaf14a2593d6c85268ccf79492bdb3",
+      "labels_sha256": "03b04742cbc02a7f77390dbe0bfcb640ee736ee668036e4c42999646e1fb931f",
+      "sequence": "SNGS-095"
+    },
+    {
+      "candidate_cache_sha256": "bb4b630ae7183c287cb9feabaea0a4cce4f4e240b22f767f22098057b2fcb75f",
+      "candidate_sequence": "SNGS-096",
+      "frame_count": 750,
+      "ground_truth_ball_frames": 495,
+      "homographies_sha256": "c3b75e2bf55ccaf873efb3dc352c46803d839dcf2312b455a5c51bc9dfa27349",
+      "labels_sha256": "de02024a3dc4ee8119e5ae31fff4c5948c6d2078f0358bd5d957e21d8c9c8a46",
+      "sequence": "SNGS-096"
+    }
+  ],
+  "experiment_id": "ball-reacquisition-v8-development",
+  "hardware": "Darwin 27.0.0, arm64",
+  "leading_candidate": {
+    "sequences": [
+      {
+        "f1": 0.844106463878327,
+        "frame_stride": 1,
+        "precision": 0.9823008849557522,
+        "recall": 0.74,
+        "sequence": "SNGS-033"
+      },
+      {
+        "f1": 0.941611234294161,
+        "frame_stride": 1,
+        "precision": 0.9564564564564565,
+        "recall": 0.9272197962154294,
+        "sequence": "SNGS-085"
+      },
+      {
+        "f1": 0.9045709703287891,
+        "frame_stride": 1,
+        "precision": 0.9170731707317074,
+        "recall": 0.8924050632911392,
+        "sequence": "SNGS-086"
+      },
+      {
+        "f1": 0.8897485493230174,
+        "frame_stride": 1,
+        "precision": 0.8829174664107485,
+        "recall": 0.8966861598440545,
+        "sequence": "SNGS-087"
+      },
+      {
+        "f1": 0.9020537124802529,
+        "frame_stride": 1,
+        "precision": 0.9580536912751678,
+        "recall": 0.8522388059701492,
+        "sequence": "SNGS-088"
+      },
+      {
+        "f1": 0.8999186330349878,
+        "frame_stride": 1,
+        "precision": 0.9404761904761905,
+        "recall": 0.8627145085803433,
+        "sequence": "SNGS-089"
+      },
+      {
+        "f1": 0.849785407725322,
+        "frame_stride": 1,
+        "precision": 0.8608695652173913,
+        "recall": 0.8389830508474576,
+        "sequence": "SNGS-090"
+      },
+      {
+        "f1": 0.9342105263157894,
+        "frame_stride": 1,
+        "precision": 0.9388429752066115,
+        "recall": 0.9296235679214403,
+        "sequence": "SNGS-091"
+      },
+      {
+        "f1": 0.9532567049808429,
+        "frame_stride": 1,
+        "precision": 0.9779874213836478,
+        "recall": 0.929745889387145,
+        "sequence": "SNGS-092"
+      },
+      {
+        "f1": 0.927920463960232,
+        "frame_stride": 1,
+        "precision": 0.9427609427609428,
+        "recall": 0.9135399673735726,
+        "sequence": "SNGS-093"
+      },
+      {
+        "f1": 0.8661417322834646,
+        "frame_stride": 1,
+        "precision": 0.8549222797927462,
+        "recall": 0.8776595744680851,
+        "sequence": "SNGS-094"
+      },
+      {
+        "f1": 0.9352226720647773,
+        "frame_stride": 1,
+        "precision": 0.924,
+        "recall": 0.9467213114754098,
+        "sequence": "SNGS-095"
+      },
+      {
+        "f1": 0.9666329625884732,
+        "frame_stride": 1,
+        "precision": 0.9676113360323887,
+        "recall": 0.9656565656565657,
+        "sequence": "SNGS-096"
+      }
+    ],
+    "temporal_config": {
+      "activation_threshold": 0.05,
+      "continuation_threshold": 0.001,
+      "continuity_weight": 1.0,
+      "maximum_displacement_px_per_sample": 120.0,
+      "maximum_gap_samples": 2,
+      "nominal_frame_step": 5,
+      "reacquisition_threshold": 0.075,
+      "use_velocity": true
+    }
+  },
+  "limitations": [
+    "Development selection is not qualification or release evidence.",
+    "SNGS-097 and SNGS-098 remain sealed and absent.",
+    "Reacquisition selects detector evidence; it does not publish a synthetic ball forecast."
+  ],
+  "maximum_center_error_px": 25.0,
+  "minimum_precision": 0.8,
+  "minimum_recall": 0.7,
+  "passing_policy_count": 9,
+  "schema_version": "1.0",
+  "selected": {
+    "sequences": [
+      {
+        "f1": 0.844106463878327,
+        "frame_stride": 1,
+        "precision": 0.9823008849557522,
+        "recall": 0.74,
+        "sequence": "SNGS-033"
+      },
+      {
+        "f1": 0.941611234294161,
+        "frame_stride": 1,
+        "precision": 0.9564564564564565,
+        "recall": 0.9272197962154294,
+        "sequence": "SNGS-085"
+      },
+      {
+        "f1": 0.9045709703287891,
+        "frame_stride": 1,
+        "precision": 0.9170731707317074,
+        "recall": 0.8924050632911392,
+        "sequence": "SNGS-086"
+      },
+      {
+        "f1": 0.8897485493230174,
+        "frame_stride": 1,
+        "precision": 0.8829174664107485,
+        "recall": 0.8966861598440545,
+        "sequence": "SNGS-087"
+      },
+      {
+        "f1": 0.9020537124802529,
+        "frame_stride": 1,
+        "precision": 0.9580536912751678,
+        "recall": 0.8522388059701492,
+        "sequence": "SNGS-088"
+      },
+      {
+        "f1": 0.8999186330349878,
+        "frame_stride": 1,
+        "precision": 0.9404761904761905,
+        "recall": 0.8627145085803433,
+        "sequence": "SNGS-089"
+      },
+      {
+        "f1": 0.849785407725322,
+        "frame_stride": 1,
+        "precision": 0.8608695652173913,
+        "recall": 0.8389830508474576,
+        "sequence": "SNGS-090"
+      },
+      {
+        "f1": 0.9342105263157894,
+        "frame_stride": 1,
+        "precision": 0.9388429752066115,
+        "recall": 0.9296235679214403,
+        "sequence": "SNGS-091"
+      },
+      {
+        "f1": 0.9532567049808429,
+        "frame_stride": 1,
+        "precision": 0.9779874213836478,
+        "recall": 0.929745889387145,
+        "sequence": "SNGS-092"
+      },
+      {
+        "f1": 0.927920463960232,
+        "frame_stride": 1,
+        "precision": 0.9427609427609428,
+        "recall": 0.9135399673735726,
+        "sequence": "SNGS-093"
+      },
+      {
+        "f1": 0.8661417322834646,
+        "frame_stride": 1,
+        "precision": 0.8549222797927462,
+        "recall": 0.8776595744680851,
+        "sequence": "SNGS-094"
+      },
+      {
+        "f1": 0.9352226720647773,
+        "frame_stride": 1,
+        "precision": 0.924,
+        "recall": 0.9467213114754098,
+        "sequence": "SNGS-095"
+      },
+      {
+        "f1": 0.9666329625884732,
+        "frame_stride": 1,
+        "precision": 0.9676113360323887,
+        "recall": 0.9656565656565657,
+        "sequence": "SNGS-096"
+      }
+    ],
+    "temporal_config": {
+      "activation_threshold": 0.05,
+      "continuation_threshold": 0.001,
+      "continuity_weight": 1.0,
+      "maximum_displacement_px_per_sample": 120.0,
+      "maximum_gap_samples": 2,
+      "nominal_frame_step": 5,
+      "reacquisition_threshold": 0.075,
+      "use_velocity": true
+    }
+  },
+  "selection_policy": "maximize_minimum_sequence_f1_subject_to_every_sequence_passing_precision_and_recall_gates",
+  "source_contract_path": "docs/benchmarks/ball-occlusion-v1-development-contract.json",
+  "source_contract_sha256": "4e4353014aeaef7b02f4b8b9e9d9767d8a0a29f83702eed3379070c73bd461e9",
+  "status": "passed"
+}

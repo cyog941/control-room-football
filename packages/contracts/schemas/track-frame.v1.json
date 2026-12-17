@@ -1,0 +1,314 @@
+{
+  "$defs": {
+    "BallEvidenceSource": {
+      "description": "Whether a published ball position was measured or causally forecast.",
+      "enum": [
+        "observed",
+        "forecast"
+      ],
+      "title": "BallEvidenceSource",
+      "type": "string"
+    },
+    "BoundingBox": {
+      "description": "Image-space detection bounds in pixels.",
+      "properties": {
+        "x_max": {
+          "minimum": 0,
+          "title": "X Max",
+          "type": "number"
+        },
+        "x_min": {
+          "minimum": 0,
+          "title": "X Min",
+          "type": "number"
+        },
+        "y_max": {
+          "minimum": 0,
+          "title": "Y Max",
+          "type": "number"
+        },
+        "y_min": {
+          "minimum": 0,
+          "title": "Y Min",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x_min",
+        "y_min",
+        "x_max",
+        "y_max"
+      ],
+      "title": "BoundingBox",
+      "type": "object"
+    },
+    "CalibrationSource": {
+      "description": "Evidence used to establish an image-to-pitch calibration.",
+      "enum": [
+        "none",
+        "pitch_keypoints",
+        "temporal_flow",
+        "external_homography",
+        "professional_annotation"
+      ],
+      "title": "CalibrationSource",
+      "type": "string"
+    },
+    "FrameQuality": {
+      "description": "Inspectable confidence and usability decision for one source frame.",
+      "properties": {
+        "calibration": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Calibration",
+          "type": "number"
+        },
+        "calibration_age_frames": {
+          "default": 0,
+          "maximum": 5,
+          "minimum": 0,
+          "title": "Calibration Age Frames",
+          "type": "integer"
+        },
+        "calibration_source": {
+          "$ref": "#/$defs/CalibrationSource",
+          "default": "none"
+        },
+        "perception": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Perception",
+          "type": "number"
+        },
+        "reasons": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Reasons",
+          "type": "array"
+        },
+        "usable": {
+          "title": "Usable",
+          "type": "boolean"
+        },
+        "visibility": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Visibility",
+          "type": "number"
+        }
+      },
+      "required": [
+        "perception",
+        "calibration",
+        "visibility",
+        "usable"
+      ],
+      "title": "FrameQuality",
+      "type": "object"
+    },
+    "ObjectClass": {
+      "description": "Objects the football perception layer may publish.",
+      "enum": [
+        "ball",
+        "goalkeeper",
+        "player",
+        "referee"
+      ],
+      "title": "ObjectClass",
+      "type": "string"
+    },
+    "TrackedObject": {
+      "description": "A visible tracked object with optional authoritative pitch coordinates.",
+      "properties": {
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "evidence_age_frames": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Evidence Age Frames",
+          "type": "integer"
+        },
+        "evidence_reliability": {
+          "default": 1.0,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Evidence Reliability",
+          "type": "number"
+        },
+        "evidence_source": {
+          "$ref": "#/$defs/BallEvidenceSource",
+          "default": "observed"
+        },
+        "image_box": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/BoundingBox"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "image_x": {
+          "minimum": 0,
+          "title": "Image X",
+          "type": "number"
+        },
+        "image_y": {
+          "minimum": 0,
+          "title": "Image Y",
+          "type": "number"
+        },
+        "object_class": {
+          "$ref": "#/$defs/ObjectClass"
+        },
+        "pitch_x": {
+          "anyOf": [
+            {
+              "maximum": 105,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pitch X"
+        },
+        "pitch_y": {
+          "anyOf": [
+            {
+              "maximum": 68,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pitch Y"
+        },
+        "raw_pitch_x": {
+          "anyOf": [
+            {
+              "maximum": 105,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Pitch X"
+        },
+        "raw_pitch_y": {
+          "anyOf": [
+            {
+              "maximum": 68,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Raw Pitch Y"
+        },
+        "team_id": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Team Id"
+        },
+        "track_id": {
+          "minimum": 0,
+          "title": "Track Id",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "track_id",
+        "object_class",
+        "confidence",
+        "image_x",
+        "image_y"
+      ],
+      "title": "TrackedObject",
+      "type": "object"
+    }
+  },
+  "description": "Normalized tactical state derived from one source-video frame.",
+  "properties": {
+    "frame_index": {
+      "minimum": 0,
+      "title": "Frame Index",
+      "type": "integer"
+    },
+    "match_id": {
+      "minLength": 1,
+      "title": "Match Id",
+      "type": "string"
+    },
+    "objects": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/TrackedObject"
+      },
+      "title": "Objects",
+      "type": "array"
+    },
+    "quality": {
+      "$ref": "#/$defs/FrameQuality"
+    },
+    "schema_version": {
+      "const": "1.0",
+      "default": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source_height": {
+      "exclusiveMinimum": 0,
+      "title": "Source Height",
+      "type": "integer"
+    },
+    "source_width": {
+      "exclusiveMinimum": 0,
+      "title": "Source Width",
+      "type": "integer"
+    },
+    "timestamp_s": {
+      "minimum": 0,
+      "title": "Timestamp S",
+      "type": "number"
+    }
+  },
+  "required": [
+    "match_id",
+    "frame_index",
+    "timestamp_s",
+    "source_width",
+    "source_height",
+    "quality"
+  ],
+  "title": "TrackFrame",
+  "type": "object"
+}

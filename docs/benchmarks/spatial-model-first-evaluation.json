@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "evaluation": "spatial_model_vs_reference",
+  "source": "model_vs_professional_annotation",
+  "dataset": "SoccerNet Game State",
+  "model_run_id": "soccernet-sngs033-spatial-window",
+  "sequence": "SNGS-033",
+  "dataset_version": "1.3",
+  "status": "failed",
+  "gate": {
+    "minimum_reference_states": 25,
+    "minimum_reference_state_recall": 0.7,
+    "minimum_possession_team_agreement": 0.8,
+    "maximum_attack_potential_mae": 0.15,
+    "maximum_defensive_stability_mae": 0.15,
+    "maximum_sustainable_threat_mae": 0.15
+  },
+  "attacking_directions": {
+    "0": 1,
+    "1": -1
+  },
+  "model_frame_count": 30,
+  "reference_frame_count": 750,
+  "overlapping_frame_count": 30,
+  "reference_state_count": 30,
+  "model_state_count": 5,
+  "jointly_observed_state_count": 5,
+  "possession_agreement_count": 4,
+  "unsupported_model_state_count": 0,
+  "reference_state_recall": 0.16666666666666666,
+  "possession_team_agreement": 0.8,
+  "attack_potential_mae": 0.03365810989212889,
+  "defensive_stability_mae": 0.25764156903090313,
+  "sustainable_threat_mae": 0.11880280530019532,
+  "reasons": [
+    "reference_state_recall_below_threshold",
+    "defensive_stability_mae_above_threshold"
+  ],
+  "limitations": [
+    "This scores model-derived visible spatial proxies against professional annotations on identical frames; it is not xG.",
+    "Metric error is calculated only where both sources agree on the visible possession team.",
+    "A passing window does not establish performance across matches, camera systems, weather, kits, or stadiums."
+  ]
+}

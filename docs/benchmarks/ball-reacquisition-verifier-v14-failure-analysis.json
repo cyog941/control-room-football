@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "experiment_id": "ball-reacquisition-verifier-v14",
+  "status": "failed_qualification_not_test_authorized",
+  "qualification_evidence_path": "docs/benchmarks/ball-reacquisition-verifier-v14-qualification.json",
+  "qualification_evidence_sha256": "361e5548d0a788e64629e7080ca2b25c2c3fefd86188ea86e0fd53b004b78cc2",
+  "qualification_sequence": "SNGS-081",
+  "qualification_access_status": "development_visible_after_one_shot_evaluation",
+  "test_sequence": "SNGS-083",
+  "test_access_status": "not_downloaded_not_inspected",
+  "observed_gate": {
+    "calibration_sample_coverage": 0.98,
+    "event_count": 26,
+    "positive_event_count": 17,
+    "negative_event_count": 9,
+    "true_positives": 11,
+    "false_positives": 1,
+    "true_negatives": 8,
+    "false_negatives": 6,
+    "precision": 0.9166666666666666,
+    "recall": 0.6470588235294118,
+    "minimum_precision": 0.8,
+    "minimum_recall": 0.7,
+    "failed_reasons": [
+      "recall_below_gate"
+    ]
+  },
+  "error_audit": {
+    "false_accepts": [
+      {
+        "source_frame_index": 56,
+        "scratch_probability": 0.2403459995985031,
+        "pretrained_probability": 0.6948093771934509,
+        "normalized_candidate_area": 0.00024326879434132328,
+        "failed_safeguards": [],
+        "visual_audit_category": "player_adjacent_visual_confusion"
+      }
+    ],
+    "false_rejects": [
+      {
+        "source_frame_index": 102,
+        "scratch_probability": 0.5821382999420166,
+        "pretrained_probability": 0.001744197099469602,
+        "normalized_candidate_area": 0.0002908312269254914,
+        "failed_safeguards": [
+          "pretrained_probability"
+        ],
+        "visual_audit_category": "player_overlap_or_motion_blur"
+      },
+      {
+        "source_frame_index": 211,
+        "scratch_probability": 0.8768391609191895,
+        "pretrained_probability": 0.39798301458358765,
+        "normalized_candidate_area": 0.00006752137495273075,
+        "failed_safeguards": [
+          "normalized_candidate_area"
+        ],
+        "visual_audit_category": "small_distant_ball"
+      },
+      {
+        "source_frame_index": 327,
+        "scratch_probability": 0.7855474948883057,
+        "pretrained_probability": 0.9979071617126465,
+        "normalized_candidate_area": 0.00006933220964892377,
+        "failed_safeguards": [
+          "normalized_candidate_area"
+        ],
+        "visual_audit_category": "small_distant_ball"
+      },
+      {
+        "source_frame_index": 328,
+        "scratch_probability": 0.2191036194562912,
+        "pretrained_probability": 0.9955658316612244,
+        "normalized_candidate_area": 0.00006175651827275201,
+        "failed_safeguards": [
+          "normalized_candidate_area"
+        ],
+        "visual_audit_category": "small_distant_ball"
+      },
+      {
+        "source_frame_index": 329,
+        "scratch_probability": 0.43140801787376404,
+        "pretrained_probability": 0.9339911341667175,
+        "normalized_candidate_area": 0.000060969915474192986,
+        "failed_safeguards": [
+          "normalized_candidate_area"
+        ],
+        "visual_audit_category": "small_distant_ball"
+      },
+      {
+        "source_frame_index": 636,
+        "scratch_probability": 0.39956581592559814,
+        "pretrained_probability": 0.9191563725471497,
+        "normalized_candidate_area": 0.00007207002305895677,
+        "failed_safeguards": [
+          "normalized_candidate_area"
+        ],
+        "visual_audit_category": "small_ball_near_fixed_area_boundary"
+      }
+    ],
+    "false_rejects_caused_only_by_fixed_area_floor": 5,
+    "false_rejects_caused_only_by_pretrained_component": 1
+  },
+  "diagnosis": "The two neural components agree on five of six missed true recoveries. Those five are rejected only by a fixed image-area floor that does not account for perspective and legitimate distant balls. The remaining miss is a player-overlap or motion-blur case rejected by the pretrained component. The consensus improves precision, but the hand-authored size safeguard is too brittle to meet the frozen qualification recall gate.",
+  "next_experiment_requirements": [
+    "Keep the failed v14 thresholds, evidence, and one-shot result immutable.",
+    "Treat SNGS-081 as development-visible in every successor experiment and never reuse it as qualification.",
+    "Keep SNGS-083 sealed as the final test sequence.",
+    "Replace the global image-area floor with a learned or perspective-aware scale signal developed without test access.",
+    "Add explicit small-distant-ball positives and player-adjacent hard negatives to successor development evidence.",
+    "Freeze a new untouched qualification sequence and all successor gates before accessing that sequence.",
+    "Require the successor to pass untouched qualification before authorizing SNGS-083."
+  ],
+  "prohibited_actions": [
+    "Do not lower or sweep v14 thresholds on SNGS-081.",
+    "Do not report v14 as qualified.",
+    "Do not download, inspect, or evaluate SNGS-083.",
+    "Do not reuse SNGS-081 as an untouched qualification sequence."
+  ]
+}
