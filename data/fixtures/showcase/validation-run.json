@@ -1,0 +1,13 @@
+{
+  "run_id": "synthetic-camera-cut",
+  "match_id": "Synthetic fixture \u00b7 no model inference",
+  "status": "completed",
+  "selected_device": "synthetic",
+  "frames_seen": 144,
+  "frames_usable": 72,
+  "source_path": "data/fixtures/showcase/sample.mp4",
+  "artifacts": {
+    "tracks": "data/fixtures/showcase/tracks.parquet",
+    "pitch_localization": "data/fixtures/showcase/fixture-mapping.json"
+  }
+}
